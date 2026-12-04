@@ -1,0 +1,33 @@
+{
+  "checkpoint": "models/bert-base-tokens4096-rare2/checkpoint-7995",
+  "device": "Apple M5 Pro",
+  "mlx": "0.32.5",
+  "dtype": "BF16 projections and attention, FP32 embedding/residual/layer norm",
+  "batch_size": 16,
+  "sort": "length ascending",
+  "blocks": 9909,
+  "characters": 926607,
+  "test_sha256": "a7d7dc70d957b0a3e01e0cd329e9a54358d82cc328040fca99df92f5d3f28fe6",
+  "fp32_reference_max_abs_diff": 1.049041748046875e-05,
+  "metrics": {
+    "punct_precision": 0.8246056949999335,
+    "punct_recall": 0.8194121685856132,
+    "punct_f1": 0.8220007285009437,
+    "boundary_f1": 0.8691890864150584,
+    "f1_，": 0.8266922944234987,
+    "support_，": 41380,
+    "f1_。": 0.8644810616262273,
+    "support_。": 19963,
+    "f1_？": 0.7949685534591195,
+    "support_？": 394,
+    "f1_！": 0.3698630136986301,
+    "support_！": 251,
+    "f1_；": 0.4030206677265501,
+    "support_；": 1446,
+    "f1_：": 0.6673662119622246,
+    "support_：": 1590,
+    "f1_、": 0.804128317397909,
+    "support_、": 10712,
+    "punct_macro_f1": 0.6757885886134514
+  }
+}

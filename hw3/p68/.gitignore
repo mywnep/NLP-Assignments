@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+/models/
+/runs/
+/data/*.jsonl
+/results/*-cpu.json
+/results/*.jsonl.gz

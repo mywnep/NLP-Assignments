@@ -1,0 +1,32 @@
+{
+  "checkpoint": "checkpoint-19269",
+  "first": "1998-06-16",
+  "last": "1998-06-30",
+  "paragraphs": 9876,
+  "characters": 926607,
+  "metrics": {
+    "test_loss": 0.05723767355084419,
+    "test_model_preparation_time": 0.0027,
+    "test_punct_precision": 0.8205986218207308,
+    "test_punct_recall": 0.8192009084187176,
+    "test_punct_f1": 0.8198991694363136,
+    "test_boundary_f1": 0.8669915436433997,
+    "test_f1_，": 0.8252365323811928,
+    "test_support_，": 41380,
+    "test_f1_。": 0.8622427654709512,
+    "test_support_。": 19963,
+    "test_f1_？": 0.8044554455445545,
+    "test_support_？": 394,
+    "test_f1_！": 0.3569553805774278,
+    "test_support_！": 251,
+    "test_f1_；": 0.35384615384615387,
+    "test_support_；": 1446,
+    "test_f1_：": 0.6759649691858579,
+    "test_support_：": 1590,
+    "test_f1_、": 0.7959251678012091,
+    "test_support_、": 10712,
+    "test_runtime": 7.0804,
+    "test_samples_per_second": 1399.503,
+    "test_steps_per_second": 87.566
+  }
+}

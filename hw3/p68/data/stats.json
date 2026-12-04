@@ -1,0 +1,84 @@
+{
+  "source_sha256": {
+    "1998-01-2003版-带音.txt": "37b85555df2f72642ff9815ac01f51d4f50024d80ca0e2e8a6be6f93b1038639",
+    "1998-02-2003版-带音.txt": "a050351664f459aed2247bc45cd46c25da2ce893e11c44a9dea06a54529f19d8",
+    "1998-03-2003版-带音.txt": "2f9d8ecfd92eec1b8a7009bd146da5faad218a34ae17fe460944bd772b2e97db",
+    "1998-04-2003版-带音.txt": "43462d53f2f7603168745af3200a9e6fe883ddcdf18618280358499e0ffc3fca",
+    "1998-05-2003版-带音.txt": "04ae37614a55c2418bcb5c7697c4980afa75a74734e930f06bee6e83022d0aea",
+    "1998-06-2003版-带音.txt": "f18f8f3d6e886644baf8306e1f08a31e3a8d390709782f913ae1ea12f3e97c5f"
+  },
+  "skipped": {
+    "empty_or_nonlexical": 181,
+    "leading_or_stacked_target_marks": 66,
+    "repeated_source_row": 6,
+    "duplicate_article": 49,
+    "damaged_paragraph": 5,
+    "paragraph_seen_in_earlier_split": 884
+  },
+  "label_map": {
+    "0": "",
+    "1": "，",
+    "2": "。",
+    "3": "？",
+    "4": "！",
+    "5": "；",
+    "6": "：",
+    "7": "、"
+  },
+  "splits": {
+    "train": {
+      "paragraphs": 102350,
+      "characters": 8952928,
+      "paragraphs_over_512_chars": 400,
+      "articles": 15313,
+      "first": "1998-01-01",
+      "last": "1998-05-31",
+      "label_counts": {
+        "0": 8198253,
+        "1": 406778,
+        "2": 196263,
+        "3": 4380,
+        "4": 2961,
+        "5": 13582,
+        "6": 18100,
+        "7": 112611
+      }
+    },
+    "validation": {
+      "paragraphs": 10317,
+      "characters": 927574,
+      "paragraphs_over_512_chars": 27,
+      "articles": 1766,
+      "first": "1998-06-01",
+      "last": "1998-06-15",
+      "label_counts": {
+        "0": 850638,
+        "1": 42373,
+        "2": 20400,
+        "3": 441,
+        "4": 250,
+        "5": 1291,
+        "6": 1634,
+        "7": 10547
+      }
+    },
+    "test": {
+      "paragraphs": 9876,
+      "characters": 926607,
+      "paragraphs_over_512_chars": 33,
+      "articles": 1503,
+      "first": "1998-06-16",
+      "last": "1998-06-30",
+      "label_counts": {
+        "0": 850871,
+        "1": 41380,
+        "2": 19963,
+        "3": 394,
+        "4": 251,
+        "5": 1446,
+        "6": 1590,
+        "7": 10712
+      }
+    }
+  }
+}
