@@ -1,2 +1,13 @@
 *.DS_Store
 slides/
+
+# HW1: original and cleaned People's Daily corpus
+/files/1998-上半年-带音(1).rar
+/files/1998-上半年-带音/
+/hw1/cleaned/people_daily_1998H1.txt
+
+# HW1: KenLM models, temporary files and compiled sampler
+/hw1/models/*.arpa
+/hw1/models/*.bin
+/hw1/models/tmp/
+/hw1/generation/compare
