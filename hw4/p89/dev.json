@@ -1,0 +1,157 @@
+{
+  "settings": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "mlx": "0.32.5",
+    "mlx_lm": "0.28.3",
+    "transformers": "4.56.2",
+    "device": "Apple M5 Pro",
+    "dtype": "bfloat16",
+    "decoding": "greedy",
+    "max_new_tokens": 256,
+    "eos_token_ids": [
+      151643,
+      151645
+    ],
+    "output_token_count": "generated tokens including the stop token when present",
+    "protocol_sha256": "1c12657cf38bcab5c6eaafb1d7e584d925bc6b92b3cd85c9e10ee6d28972e7b0",
+    "runner_sha256": "5526e90c640e1a0e34deaf8274dc88409c69486485afd5b9b09a90f250c31c2d"
+  },
+  "rows": [
+    {
+      "case": "D1",
+      "variant": "direct",
+      "started_utc": "2026-12-06T10:22:16.128+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\n\nWork: 杜牧《赠别二首·其二》\nPassage:\n多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。",
+      "reply": "I am in love yet pretend to be cold,\nOnly seeing smiles turn into frown.\nThe candle weeps as it watches us part,\nWeeping till the stars in the sky fall.",
+      "input_tokens": 102,
+      "output_tokens": 39,
+      "finish": "stop",
+      "seconds": 0.5628
+    },
+    {
+      "case": "D1",
+      "variant": "images",
+      "started_utc": "2026-12-06T10:22:16.692+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nKeep the concrete images and names in the text. Avoid introducing a new object for the sake of a rhyme.\nWork: 杜牧《赠别二首·其二》\nPassage:\n多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。",
+      "reply": "My heart is full of love, yet it seems cold,\nOnly in sorrow can I not laugh.\nThe candle weeps as it burns,\nWeeping for me till the sun rises.",
+      "input_tokens": 124,
+      "output_tokens": 38,
+      "finish": "stop",
+      "seconds": 0.5418
+    },
+    {
+      "case": "D1",
+      "variant": "relations",
+      "started_utc": "2026-12-06T10:22:17.234+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nKeep who perceives or acts, and preserve contrasts, negation, uncertainty and questions where the source uses them.\nWork: 杜牧《赠别二首·其二》\nPassage:\n多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。",
+      "reply": "Many a heart is cold,\nYet in the wine-cup smiles are few.\nThe candle weeps for parting,\nWeeping till the dawn.",
+      "input_tokens": 125,
+      "output_tokens": 31,
+      "finish": "stop",
+      "seconds": 0.4511
+    },
+    {
+      "case": "D1",
+      "variant": "standards",
+      "started_utc": "2026-12-06T10:22:17.686+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nKeep the concrete images and names in the text. Avoid introducing a new object for the sake of a rhyme. Keep who perceives or acts, and preserve contrasts, negation, uncertainty and questions where the source uses them.\nWork: 杜牧《赠别二首·其二》\nPassage:\n多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。",
+      "reply": "True to its heart's intent, it shows no care,\nOnly in the wine hall does it find its ease.\nThe candle, with a mind of its own, weeps,\nWeeping till the dawn, for it's so sad.",
+      "input_tokens": 147,
+      "output_tokens": 49,
+      "finish": "stop",
+      "seconds": 0.6839
+    },
+    {
+      "case": "D1",
+      "variant": "note",
+      "started_utc": "2026-12-06T10:22:18.371+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nChinese reading note for this excerpt: 尊是酒器。蜡烛流蜡如垂泪，诗写它有心怜惜离别的人。\nWork: 杜牧《赠别二首·其二》\nPassage:\n多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。",
+      "reply": "I am so full of feeling,  \nAs if I have no feelings at all.  \nBut I only see the cup before me,  \nAnd laugh not at the parting's pain.  \nThe candle has a heart of its own,  \nAnd weeps for the parting friend.  \nIt weeps for the parting friend.  \nIt weeps for the parting friend.",
+      "input_tokens": 134,
+      "output_tokens": 79,
+      "finish": "stop",
+      "seconds": 1.0445
+    },
+    {
+      "case": "D1",
+      "variant": "example",
+      "started_utc": "2026-12-06T10:22:19.416+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nExample (separate from the passage):\n舟随江水去，\n似是岸山行。\nMy boat slips downriver,\nThe hills on shore seem to move.\nWork: 杜牧《赠别二首·其二》\nPassage:\n多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。",
+      "reply": "My heart is full of feeling,\nBut it seems to have no emotion,\nOnly in the wine hall do I find my smile hard to keep.\nThe candle has a heart of its own,\nIt weeps tears for us all night long.",
+      "input_tokens": 136,
+      "output_tokens": 49,
+      "finish": "stop",
+      "seconds": 0.6858
+    },
+    {
+      "case": "D2",
+      "variant": "images",
+      "started_utc": "2026-12-06T10:22:20.103+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nKeep the concrete images and names in the text. Avoid introducing a new object for the sake of a rhyme.\nWork: 范仲淹《渔家傲·秋思》\nPassage:\n人不寐，\n将军白发征夫泪。",
+      "reply": "No rest for me,\nSoldiers' tears mingle with the general's white hair.",
+      "input_tokens": 106,
+      "output_tokens": 18,
+      "finish": "stop",
+      "seconds": 0.3065
+    },
+    {
+      "case": "D2",
+      "variant": "relations",
+      "started_utc": "2026-12-06T10:22:20.410+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nKeep who perceives or acts, and preserve contrasts, negation, uncertainty and questions where the source uses them.\nWork: 范仲淹《渔家傲·秋思》\nPassage:\n人不寐，\n将军白发征夫泪。",
+      "reply": "Do not sleep, my friend,\nThe generals have white hair,\nThe soldiers shed tears.",
+      "input_tokens": 107,
+      "output_tokens": 19,
+      "finish": "stop",
+      "seconds": 0.3289
+    },
+    {
+      "case": "D2",
+      "variant": "standards",
+      "started_utc": "2026-12-06T10:22:20.740+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nKeep the concrete images and names in the text. Avoid introducing a new object for the sake of a rhyme. Keep who perceives or acts, and preserve contrasts, negation, uncertainty and questions where the source uses them.\nWork: 范仲淹《渔家傲·秋思》\nPassage:\n人不寐，\n将军白发征夫泪。",
+      "reply": "Work:  \nNot sleeping,\nSoldiers' white hair, soldiers' tears.",
+      "input_tokens": 129,
+      "output_tokens": 17,
+      "finish": "stop",
+      "seconds": 0.3011
+    },
+    {
+      "case": "D2",
+      "variant": "note",
+      "started_utc": "2026-12-06T10:22:21.042+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nChinese reading note for this excerpt: 末句把将军的白发与戍卒的眼泪并置，前句写边地之人夜不能寐。\nWork: 范仲淹《渔家傲·秋思》\nPassage:\n人不寐，\n将军白发征夫泪。",
+      "reply": "I cannot sleep,\nSoldiers' white hair and my tears.",
+      "input_tokens": 117,
+      "output_tokens": 14,
+      "finish": "stop",
+      "seconds": 0.2563
+    },
+    {
+      "case": "D2",
+      "variant": "example",
+      "started_utc": "2026-12-06T10:22:21.299+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\nExample (separate from the passage):\n舟随江水去，\n似是岸山行。\nMy boat slips downriver,\nThe hills on shore seem to move.\nWork: 范仲淹《渔家傲·秋思》\nPassage:\n人不寐，\n将军白发征夫泪。",
+      "reply": "Sleepless, I watch the soldiers,\nWhose white hair I see on the general,\nAnd tears fall from the soldiers.",
+      "input_tokens": 118,
+      "output_tokens": 26,
+      "finish": "stop",
+      "seconds": 0.4015
+    },
+    {
+      "case": "D2",
+      "variant": "direct",
+      "started_utc": "2026-12-06T10:22:21.701+00:00",
+      "prompt": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\n\nWork: 范仲淹《渔家傲·秋思》\nPassage:\n人不寐，\n将军白发征夫泪。",
+      "reply": "Sleepless, I watch,\nGenerals gray, soldiers weep.",
+      "input_tokens": 84,
+      "output_tokens": 15,
+      "finish": "stop",
+      "seconds": 0.2659
+    }
+  ]
+}

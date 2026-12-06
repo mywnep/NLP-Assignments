@@ -1,0 +1,35 @@
+{
+  "task": "P66",
+  "question": "先列关系再翻译，能否减少英文规则中的条件范围错误？",
+  "system": "You translate Chinese public notices into English.",
+  "template": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\n{instruction}\nGlossary: {term}\nChinese notice: {source}",
+  "variants": {
+    "direct": "",
+    "relations": "Before translating, add a short Relations line. Identify the actors and actions, the conditions that permit or block them, and the scope of each exception. Then give the translation.",
+    "length": "This passage is one entry in a collection of short notices. Its page has wide margins and a plain heading. The collection uses the same layout throughout its printed edition and index."
+  },
+  "decision": [
+    "主指标为复杂测试句的两项关系核对数。只有分解组超过直接组和等长组，且普通句两项关系的总通过数不降，才支持保留额外步骤。并列时保留直接提示。",
+    "逐条按两个关系点和一个术语点打 0 或 1。英语同义表达可得关系分；术语需用于指定中文项，接受大小写、单复数和所有格变化。漏掉或反转均记 0。",
+    "只评最终译文。有 Translation: 时取最后一个该标签之后的文本；没有标签时取独立的最终英文译文，没有可分辨的译文记零。是否按要求给出标签单列。输出截断保留。",
+    "以直接翻译为起点逐项统计改对与改错。三版处理相同原文和术语表，使用同一模型、贪心解码和 256 个新词元上限。记录输入、输出词元、单次推理耗时、调用数及原始回复。测试材料不参与提示修改。"
+  ],
+  "cases": [
+    {"id":"D1","split":"dev","group":"complex","family":"必要条件及临时暂停","term":"资料室 = records room","source":"只有在周五前获批的申请者才能进入资料室。若管理员宣布暂停开放，已获批者也不得进入。","checks":["入室必须在周五之前获批；周五当天不在范围内","暂停时已获批者也不能进入","records room"]},
+    {"id":"D2","split":"dev","group":"complex","family":"否定一项推论","term":"借用证 = loan pass","source":"借用证没有被撤销，并不表示续借已经获批。收到续借通知的人才可以继续使用设备。","checks":["证件未撤销不等于续借已批准","继续使用的必要条件是收到续借通知","loan pass"]},
+    {"id":"D3","split":"dev","group":"complex","family":"禁止因缺件拒收与签收效力","term":"补件 = supplementary document","source":"收件员不得以原件缺少印章为由拒收补件。签收补件也不表示原件已经通过审查。","checks":["原件少章不能成为拒收补件的理由","签收补件不等于原件过审","supplementary document"]},
+    {"id":"D4","split":"dev","group":"ordinary","family":"公告时间及地点","term":"取件台 = collection desk","source":"取件台每天九点开放。访客在东门领取号码牌。","checks":["每天九点开放","访客从东门领取号码牌","collection desk"]},
+    {"id":"C1","split":"test","group":"complex","family":"替代凭证及独立限制","term":"阅览券 = reading pass","source":"持阅览券或预约短信，任意一种即可入场。无论出示哪一种，未满十二岁者都须由成人陪同。","checks":["两种凭证任一足够而非两者齐全","不满十二岁无论用哪种都须成人陪同","reading pass"]},
+    {"id":"C2","split":"test","group":"complex","family":"替代凭证及独立限制","term":"寄存单 = deposit slip","source":"出示寄存单或回答登记时的问题，两种办法任选一种即可领回行李。无论选哪种，均不得代别人领取。","checks":["出示寄存单或回答原登记问题任一足够","两种办法均不能代他人领行李","deposit slip"]},
+    {"id":"C3","split":"test","group":"complex","family":"两个事件均完成后解除禁止","term":"封存箱 = sealed box","source":"在清点和拍照两项都完成之前，封存箱不得移走。只完成其中一项，禁令仍然有效。","checks":["必须清点和拍照两项都完成才解除移动限制","只完成一项时仍禁止移动","sealed box"]},
+    {"id":"C4","split":"test","group":"complex","family":"两个事件均完成后解除禁止","term":"公示栏 = notice board","source":"在负责人签字和公告张贴两件事均办妥之前，公示栏上的旧表不能撤下。单是贴出了公告也不够。","checks":["撤下旧表须同时满足签字和公告张贴","仅张贴公告不足以撤旧表","notice board"]},
+    {"id":"C5","split":"test","group":"complex","family":"只免一项义务","term":"临时摊位 = temporary stall","source":"雨天使用临时摊位可以免交场地费，但押金仍须缴纳。免交场地费的规定只限当天。","checks":["雨天只免场地费，押金仍须交","免场地费只限当天","temporary stall"]},
+    {"id":"C6","split":"test","group":"complex","family":"只免一项义务","term":"通行条 = access slip","source":"夜班人员凭通行条可免去登记姓名的手续，车牌仍要登记。这项豁免不适用于随行访客。","checks":["夜班人员凭条只免姓名登记，车牌仍登记","随行访客不享受豁免","access slip"]},
+    {"id":"C7","split":"test","group":"complex","family":"例外的适用范围再受限制","term":"副本 = duplicate copy","source":"副本一般不得带走，授课时可以借出；即使是授课，只要该本带有手写批注，也不得外借。","checks":["通常不能带走，授课时有借出例外","带手写批注的副本即便授课也不得外借","duplicate copy"]},
+    {"id":"C8","split":"test","group":"complex","family":"例外的适用范围再受限制","term":"备用钥匙 = spare key","source":"备用钥匙通常不外借，抢修时可以借用；但若钥匙上挂着红牌，即使抢修也不能借出。","checks":["通常不借，抢修可借","挂红牌即使抢修也不能借","spare key"]},
+    {"id":"O1","split":"test","group":"ordinary","family":"位置及负责人","term":"咨询台 = information desk","source":"咨询台位于南门。值班人员在那里发放地图。","checks":["位置在南门","值班人员在那里发放地图","information desk"]},
+    {"id":"O2","split":"test","group":"ordinary","family":"物品归属及数量","term":"展柜 = display case","source":"展柜里放着两件瓷器。东墙挂着一张照片。","checks":["柜中有两件瓷器","东墙上有一张照片","display case"]},
+    {"id":"O3","split":"test","group":"ordinary","family":"顺序及责任人","term":"登记簿 = register","source":"工作人员先打开登记簿，再由访客签名。","checks":["工作人员打开登记簿","随后由访客签名","register"]},
+    {"id":"O4","split":"test","group":"ordinary","family":"开放日及归还地点","term":"工具架 = tool rack","source":"工坊每周三开放。用完的扳手放回工具架。","checks":["每周三开放","使用后的扳手放回架上","tool rack"]}
+  ]
+}

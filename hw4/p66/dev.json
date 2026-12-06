@@ -1,0 +1,157 @@
+{
+  "settings": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "mlx": "0.32.5",
+    "mlx_lm": "0.28.3",
+    "transformers": "4.56.2",
+    "device": "Apple M5 Pro",
+    "dtype": "bfloat16",
+    "decoding": "greedy",
+    "max_new_tokens": 256,
+    "eos_token_ids": [
+      151643,
+      151645
+    ],
+    "output_token_count": "generated tokens including the stop token when present",
+    "protocol_sha256": "43c7111203f1059998580ecd29ebe0e4376fa525c6a9848b7505818c24f9f2bb",
+    "runner_sha256": "5526e90c640e1a0e34deaf8274dc88409c69486485afd5b9b09a90f250c31c2d"
+  },
+  "rows": [
+    {
+      "case": "D1",
+      "variant": "direct",
+      "started_utc": "2026-12-06T10:22:05.976+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\n\nGlossary: 资料室 = records room\nChinese notice: 只有在周五前获批的申请者才能进入资料室。若管理员宣布暂停开放，已获批者也不得进入。",
+      "reply": "Translation: Only applicants whose applications have been approved before Friday are allowed to enter the records room. Even if the administrator declares a temporary closure, those who have already been approved are not allowed to enter.",
+      "input_tokens": 93,
+      "output_tokens": 41,
+      "finish": "stop",
+      "seconds": 0.6306
+    },
+    {
+      "case": "D1",
+      "variant": "relations",
+      "started_utc": "2026-12-06T10:22:06.609+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nBefore translating, add a short Relations line. Identify the actors and actions, the conditions that permit or block them, and the scope of each exception. Then give the translation.\nGlossary: 资料室 = records room\nChinese notice: 只有在周五前获批的申请者才能进入资料室。若管理员宣布暂停开放，已获批者也不得进入。",
+      "reply": "Relations: \n- 申请者: can enter the records room\n- 管理员: can close the records room\nConditions:\n- Only those who have been approved before Friday can enter the records room.\n- Those who have been approved cannot enter even if the administrator declares the records room closed.\n\nTranslation: \nTranslation: Only those who have been approved before Friday can enter the records room. Those who have been approved cannot enter even if the administrator declares the records room closed.",
+      "input_tokens": 128,
+      "output_tokens": 99,
+      "finish": "stop",
+      "seconds": 1.2661
+    },
+    {
+      "case": "D1",
+      "variant": "length",
+      "started_utc": "2026-12-06T10:22:07.876+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nThis passage is one entry in a collection of short notices. Its page has wide margins and a plain heading. The collection uses the same layout throughout its printed edition and index.\nGlossary: 资料室 = records room\nChinese notice: 只有在周五前获批的申请者才能进入资料室。若管理员宣布暂停开放，已获批者也不得进入。",
+      "reply": "Translation: Only applicants whose applications have been approved before Friday are allowed access to the records room. Even if the administrator declares a temporary closure, those who have already been approved are not permitted to enter.",
+      "input_tokens": 128,
+      "output_tokens": 41,
+      "finish": "stop",
+      "seconds": 0.578
+    },
+    {
+      "case": "D2",
+      "variant": "relations",
+      "started_utc": "2026-12-06T10:22:08.455+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nBefore translating, add a short Relations line. Identify the actors and actions, the conditions that permit or block them, and the scope of each exception. Then give the translation.\nGlossary: 借用证 = loan pass\nChinese notice: 借用证没有被撤销，并不表示续借已经获批。收到续借通知的人才可以继续使用设备。",
+      "reply": "Relations: \n- 借用证 (loan pass)：an official document allowing the use of equipment.\n- 续借 (renewal)：to extend the period of use of equipment.\n\nConditions:\n- 借用证没有被撤销 (the loan pass has not been revoked)：the document remains valid.\n- 续借已经获批 (renewal has been approved)：the renewal process has been completed.\n\nScope:\n- 收到续借通知的人 (those who received the renewal notice)：only those who have been informed about the renewal can continue using the equipment.\n\nTranslation: \nTranslation: The loan pass has not been revoked, but it does not mean that the renewal has been approved. Only those who have received the renewal notice can continue using the equipment.",
+      "input_tokens": 126,
+      "output_tokens": 164,
+      "finish": "stop",
+      "seconds": 2.017
+    },
+    {
+      "case": "D2",
+      "variant": "length",
+      "started_utc": "2026-12-06T10:22:10.473+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nThis passage is one entry in a collection of short notices. Its page has wide margins and a plain heading. The collection uses the same layout throughout its printed edition and index.\nGlossary: 借用证 = loan pass\nChinese notice: 借用证没有被撤销，并不表示续借已经获批。收到续借通知的人才可以继续使用设备。",
+      "reply": "Translation: The loan pass has not been revoked, and it does not mean that the renewal has been approved. The person who receives the renewal notification can continue to use the equipment.",
+      "input_tokens": 126,
+      "output_tokens": 37,
+      "finish": "stop",
+      "seconds": 0.517
+    },
+    {
+      "case": "D2",
+      "variant": "direct",
+      "started_utc": "2026-12-06T10:22:10.990+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\n\nGlossary: 借用证 = loan pass\nChinese notice: 借用证没有被撤销，并不表示续借已经获批。收到续借通知的人才可以继续使用设备。",
+      "reply": "Translation: The loan pass has not been revoked, and it does not mean that the renewal has been approved. The person who receives the renewal notification can continue to use the equipment.",
+      "input_tokens": 91,
+      "output_tokens": 37,
+      "finish": "stop",
+      "seconds": 0.5412
+    },
+    {
+      "case": "D3",
+      "variant": "length",
+      "started_utc": "2026-12-06T10:22:11.532+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nThis passage is one entry in a collection of short notices. Its page has wide margins and a plain heading. The collection uses the same layout throughout its printed edition and index.\nGlossary: 补件 = supplementary document\nChinese notice: 收件员不得以原件缺少印章为由拒收补件。签收补件也不表示原件已经通过审查。",
+      "reply": "Translation: The courier shall not refuse to accept supplementary documents on the grounds of the original lacking a seal. Accepting the supplementary documents does not imply that the original has been reviewed.",
+      "input_tokens": 125,
+      "output_tokens": 37,
+      "finish": "stop",
+      "seconds": 0.5328
+    },
+    {
+      "case": "D3",
+      "variant": "direct",
+      "started_utc": "2026-12-06T10:22:12.066+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\n\nGlossary: 补件 = supplementary document\nChinese notice: 收件员不得以原件缺少印章为由拒收补件。签收补件也不表示原件已经通过审查。",
+      "reply": "Translation: The recipient shall not refuse to accept supplementary documents on the grounds that the original lacks a seal. Accepting the supplementary documents does not mean that the original has been reviewed.",
+      "input_tokens": 90,
+      "output_tokens": 37,
+      "finish": "stop",
+      "seconds": 0.5421
+    },
+    {
+      "case": "D3",
+      "variant": "relations",
+      "started_utc": "2026-12-06T10:22:12.609+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nBefore translating, add a short Relations line. Identify the actors and actions, the conditions that permit or block them, and the scope of each exception. Then give the translation.\nGlossary: 补件 = supplementary document\nChinese notice: 收件员不得以原件缺少印章为由拒收补件。签收补件也不表示原件已经通过审查。",
+      "reply": "Relations: 收件员 (actor) and 补件 (action) (condition)\n\nTranslation: The recipient shall not refuse to accept a supplementary document on the grounds that the original lacks a seal. Accepting the supplementary document does not imply that the original has been reviewed.\n\nBefore translating, add a short Relations line. Identify the actors and actions, the conditions that permit or block them, and the scope of each exception. Then give the translation.\n\nRelations: 收件员 (actor) and 补件 (action) (condition)\n\nTranslation: The recipient shall not refuse to accept a supplementary document on the grounds that the original lacks a seal. Accepting the supplementary document does not imply that the original has been reviewed.",
+      "input_tokens": 125,
+      "output_tokens": 148,
+      "finish": "stop",
+      "seconds": 1.842
+    },
+    {
+      "case": "D4",
+      "variant": "direct",
+      "started_utc": "2026-12-06T10:22:14.452+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\n\nGlossary: 取件台 = collection desk\nChinese notice: 取件台每天九点开放。访客在东门领取号码牌。",
+      "reply": "Translation: The collection desk is open every day at 9:00. Visitors can obtain a number plate at the east gate.",
+      "input_tokens": 82,
+      "output_tokens": 28,
+      "finish": "stop",
+      "seconds": 0.4111
+    },
+    {
+      "case": "D4",
+      "variant": "relations",
+      "started_utc": "2026-12-06T10:22:14.863+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nBefore translating, add a short Relations line. Identify the actors and actions, the conditions that permit or block them, and the scope of each exception. Then give the translation.\nGlossary: 取件台 = collection desk\nChinese notice: 取件台每天九点开放。访客在东门领取号码牌。",
+      "reply": "Relations: \n- Collection desk (取件台) opens at 9 AM every day.\n- Visitors receive a number plate at the East Gate.\n\nTranslation:\n\"Collection desk (取件台) opens at 9 AM every day. Visitors receive a number plate at the East Gate.\"",
+      "input_tokens": 117,
+      "output_tokens": 59,
+      "finish": "stop",
+      "seconds": 0.8181
+    },
+    {
+      "case": "D4",
+      "variant": "length",
+      "started_utc": "2026-12-06T10:22:15.682+00:00",
+      "prompt": "Translate the following notice into English. Use the glossary term for the indicated Chinese expression. Begin the final English text with 'Translation:'.\nThis passage is one entry in a collection of short notices. Its page has wide margins and a plain heading. The collection uses the same layout throughout its printed edition and index.\nGlossary: 取件台 = collection desk\nChinese notice: 取件台每天九点开放。访客在东门领取号码牌。",
+      "reply": "Translation: The collection desk is open every day at 9:00 AM. Visitors can obtain a number plate at the east gate.",
+      "input_tokens": 117,
+      "output_tokens": 29,
+      "finish": "stop",
+      "seconds": 0.4449
+    }
+  ]
+}

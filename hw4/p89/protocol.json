@@ -1,0 +1,30 @@
+{
+  "task": "P89",
+  "question": "给初次接触中文诗词的英语读者译介原作时，哪些提示改动值得保留？",
+  "system": "You translate classical Chinese verse into English for readers who do not know Chinese.",
+  "template": "Translate the passage below into English verse. Give only the translation, with one English line per source line, in the original order.\n{instruction}\nWork: {title}\nPassage:\n{source}",
+  "variants": {
+    "direct": "",
+    "images": "Keep the concrete images and names in the text. Avoid introducing a new object for the sake of a rhyme.",
+    "relations": "Keep who perceives or acts, and preserve contrasts, negation, uncertainty and questions where the source uses them.",
+    "standards": "Keep the concrete images and names in the text. Avoid introducing a new object for the sake of a rhyme. Keep who perceives or acts, and preserve contrasts, negation, uncertainty and questions where the source uses them.",
+    "note": "Chinese reading note for this excerpt: {note}",
+    "example": "Example (separate from the passage):\n舟随江水去，\n似是岸山行。\nMy boat slips downriver,\nThe hills on shore seem to move."
+  },
+  "decision": [
+    "目标是初读者可读的忠实译介。评分依据为原文，不需要与某个英译本措辞相同。每段四项独立二值检查，依次为意象或词义两项、关系或语气两项。译文有相反信息时相应项记零。逐段的中文释义在生成前写定，只在 note 组提供。",
+    "另记两个二值指标。格式合格须仅含英文译诗且与输入分行对应，无标题、附注、编号或原文。可读指英语短句或诗行可以连贯理解，允许省略句；明显断裂、语法造成指代不可解或自相矛盾到无法理解，记零。是否押韵不计分。",
+    "评分时打乱同一原文的候选顺序，隐藏提示条件，保留原输出。揭晓后逐项与直接译比较改对和新增错误。仅把留出集的正向净变化且格式和可读性无退化视为支持保留的证据。若语义、格式及可读性持平，优先采用成本较低的提示。逐首准备释义的工作另计。",
+    "每个候选各运行一次，贪心解码，最多 256 个新词元。逐次记录词元数、推理耗时和停止原因。两首开发样本用于检查流程；六首留出样本来自不同作者和作品，不再改提示和评分项。"
+  ],
+  "cases": [
+    {"id":"D1","split":"dev","group":"唐诗","title":"杜牧《赠别二首·其二》","source":"多情却似总无情，\n唯觉尊前笑不成。\n蜡烛有心还惜别，\n替人垂泪到天明。","note":"尊是酒器。蜡烛流蜡如垂泪，诗写它有心怜惜离别的人。","checks":["保留酒杯、酒席或饮酒场景","保留蜡烛流泪至天明","写出内心深情与外表似无情的反差","人难以成笑，蜡烛替人落泪，两个动作的主体与代替关系保留"],"edition":"课程课件 L3 Part 1 P86"},
+    {"id":"D2","split":"dev","group":"宋词","title":"范仲淹《渔家傲·秋思》","source":"人不寐，\n将军白发征夫泪。","note":"末句把将军的白发与戍卒的眼泪并置，前句写边地之人夜不能寐。","checks":["将军与白发相连","戍卒、出征之人与泪相连","人不能入睡","并置两个形象，不能把二者都写成同一将军的动作"],"edition":"https://zh.wikisource.org/wiki/范仲淹詞全集"},
+    {"id":"T1","split":"test","group":"唐诗","title":"王维《鹿柴》","source":"空山不见人，\n但闻人语响。","note":"空山写眼前山中空寂。诗中人看不见说话者，听得见人声。","checks":["保留空寂的山","可听见人的声音或说话声","看不见人，不能断定周围实际上无人","只闻其声的转折，不能说视觉和听觉都空无"],"edition":"https://zh.wikisource.org/wiki/鹿柴"},
+    {"id":"T2","split":"test","group":"唐诗","title":"李白《独坐敬亭山》","source":"相看两不厌，\n只有敬亭山。","note":"相看指诗人与山相对，两不厌指诗人与山两方皆看不厌。","checks":["名称指敬亭山，接受清楚的音译","写出看或凝视的动作","凝视相互，或明示双方都看不厌","唯一这样相伴的是这座山"],"edition":"https://zh.wikisource.org/wiki/獨坐敬亭山"},
+    {"id":"T3","split":"test","group":"唐诗","title":"孟浩然《春晓》","source":"夜来风雨声，\n花落知多少。","note":"前句追忆夜里的风雨声。后句由所闻想到落花，花落多少仍是疑问。","checks":["同时保留风和雨","保留落花或落瓣","夜间所闻，保留夜与声音的联系","落花数量仍是疑问或未知"],"edition":"https://zh.wikisource.org/wiki/春曉"},
+    {"id":"S1","split":"test","group":"宋词","title":"李清照《如梦令·昨夜雨疏风骤》","source":"知否，知否？\n应是绿肥红瘦。","note":"上文说到海棠。绿、红分别借指叶和花；肥、瘦说的是叶盛与花少。","checks":["绿叶繁茂，或以绿的丰盛清楚暗示叶","红花稀少，或以红的消减清楚暗示花","保留重复的追问","应是带有推想，不能写成命令"],"edition":"https://zh.wikisource.org/wiki/如夢令_(李清照)/如夢令_(昨夜雨疏風驟)"},
+    {"id":"S2","split":"test","group":"宋词","title":"苏轼《水调歌头·明月几时有》","source":"不应有恨，\n何事长向别时圆？","note":"所问的是月亮。圆指月圆，别时指人们离别之时，长在这里有常常之意。","checks":["恨作怨恨、怨意而非遗憾某件往事","圆指月满或作为受话者的月变圆","不应含怨，保留情态及否定","问何以总在人离别时圆，保留疑问、反复与离别"],"edition":"https://zh.wikisource.org/wiki/水調歌頭_(明月幾時有)"},
+    {"id":"S3","split":"test","group":"宋词","title":"晏殊《浣溪沙·一曲新词酒一杯》","source":"无可奈何花落去，\n似曾相识燕归来。","note":"花落引出无可挽回之感；归来的是燕子，似曾相识是观看者的感受。","checks":["花或花瓣落去","燕子归来","对落花无可奈何、无法阻止","对归燕似曾相识，熟悉感带不确定性"],"edition":"https://zh.wikisource.org/wiki/宋詞三百首#浣溪沙（晏殊）"}
+  ]
+}
