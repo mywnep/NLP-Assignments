@@ -11,3 +11,32 @@ slides/
 /hw1/models/*.bin
 /hw1/models/tmp/
 /hw1/generation/compare
+
+# Local inputs, course materials and exported forum pages
+/files/
+/hw3/*.html
+/models/
+**/__pycache__/
+*.py[cod]
+.venv*/
+node_modules/
+/project/l6-pi/pi-source/
+/project/l6-pi/test-run/
+/project/l6-pi/fresh*.json*
+/hw1/generation/result_*.txt
+/hw1/generation/temperature_*.txt
+/hw1/generation/*.log
+/hw1/models/*.log
+/hw1/models/*.time
+
+# Local editing rounds and archive handoff
+/Gemini交接/
+/Gemini润色总索引.md
+/Piazza发帖/
+/润色完成/
+/待补实验.md
+Gemini润色交接.md
+gemini-code-*.md
+/hw4/p15/HANDOFF.md
+/course-archive.bundle
+/归档说明.md
