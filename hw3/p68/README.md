@@ -47,3 +47,10 @@ python hw3/p68/train.py --token-budget 4096 --rare-weight 2
 ```
 
 报告采用该组第 3 轮的 `runs/bert-base-tokens4096-rare2/checkpoint-7995`。复现长文解码时，把该检查点的模型配置、权重和分词器文件放在 `hw3/p68/models/bert-base-tokens4096-rare2/checkpoint-7995/`。四组各轮指标见[验证集对照](results/四组验证对照.md)。
+
+四份末轮记录的 `log_history` 均包含三轮验证结果。按 `epoch` 和 `step` 可定位表中的各行，包括 4096 token 普通交叉熵组在第 2 轮取得的最高验证 macro-F1。固定批量、普通交叉熵的基线日志未单列 macro-F1，复算时对七类标点各自的 `eval_f1_*` 取算术平均，最后再四舍五入。
+
+| 批量 | 普通交叉熵 | 加权交叉熵 |
+|---|---|---|
+| 固定 16 | [三轮记录](results/checkpoint-19269/trainer_state.json) | [三轮记录](results/bert-base-rare2/checkpoint-19269/trainer_state.json) |
+| 4096 token | [三轮记录](results/bert-base-tokens4096/checkpoint-7995/trainer_state.json) | [三轮记录](results/bert-base-tokens4096-rare2/checkpoint-7995/trainer_state.json) |

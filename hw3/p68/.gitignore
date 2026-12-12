@@ -5,3 +5,9 @@ __pycache__/
 /data/*.jsonl
 /results/*-cpu.json
 /results/*.jsonl.gz
+
+# The last trainer state in each run includes all three evaluation rounds.
+/results/**/checkpoint-6423/trainer_state.json
+/results/**/checkpoint-12846/trainer_state.json
+/results/**/checkpoint-2665/trainer_state.json
+/results/**/checkpoint-5330/trainer_state.json

@@ -1,7 +1,11 @@
 """Run the P15 public booking-policy experiment with either pinned model.
 
-Usage: python compare.py qwen --output qwen.json
-       python compare.py smollm --model-dir /path/to/snapshot --output smollm.json
+The archived booking-mlx-*.json results used MLX. The CLI defaults to CPU.
+To compare fresh runs with the archived results, use a separate output directory:
+
+    out=$(mktemp -d)
+    python compare.py qwen --backend mlx --output "$out/booking-mlx-qwen.json"
+    python compare.py smollm --backend mlx --output "$out/booking-mlx-smollm.json"
 """
 
 import argparse

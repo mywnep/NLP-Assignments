@@ -14,51 +14,29 @@
 | P70、91、92 | [KV 缓存](p70/cache_memory.py) | [耗时与逐层差异](p70/缓存对照.json) |
 | P86 | [英文登记簿](p70/cache_memory.py) · [符号登记簿](p86/segmented_recall.py) | [Qwen 读回](p86/号码读回.json) · [百万符号分段读回](p86/百万符号分段读回.json) |
 | P95 | [矩阵与索引](p95/stream_memory.py) | [百万事件](p95/百万事件.json) |
-| P101–102 | [Mamba-3 与 RWKV-7](p101/state_updates.py) | [四路写入与消融](p101/四路写入与消融.json) · [双路预实验](p101/状态读回.json) |
+| P101–102 | [Mamba-3 与 RWKV-7](p101/state_updates.py) | [四路写入与消融](p101/四路写入与消融.json) |
 | P134 | [双向配对与版本过滤](p134/retrieval_eval.py) | [条款排名](p134/双语检索.json) |
 | P174 | [整体、片段与扩展阅读](p174/enterprise_read.py) | [译审对照](p174/译审对照.json) |
 | P188 | [NICE 节号检索](p188/guideline_routes.py) | [逐题结果](p188/指南节号检索.json) |
-| P276–281 | [固定排序](p276-280/replay.py) · [组件重建](p276-280/components.py) | [逐站记录](p276-280/逐站记录.json) · [历史记录](p276-280/组件重建记录.json) · [组件复跑](p276-280/组件复跑记录.json) |
+| P276–281 | [固定排序](p276-280/replay.py) · [组件重建](p276-280/components.py) | [逐站记录](p276-280/逐站记录.json) · [组件复跑](p276-280/组件复跑记录.json) |
 
-从根目录运行 `python3 hw8/p276-280/replay.py` 可用标准库复查八组记录。第一套沿用课件顺序，第二套用十份重建 DOCX、Docling、Qdrant 和 Haystack 实际检索。两套均非 P280 原始 Windows 实验包。
+## 复查合同问答
 
-固定排序重放在候选筛选前将工单副本改为请求中的事故日。组件实验的 `before_effective` 与 `on_effective` 仍从同一索引取回 8 月 20 日的工单。组包时才把请求中的 8 月 14 日或 15 日写入正式证据副本。复跑记录中可沿 `search.candidates`、`pack.overrides`、`pack.evidence` 核对改动，检索使用的可知截止日仍为 8 月 24 日。
+八组情形均按课件重建。在仓库根目录运行 `python3 hw8/p276-280/replay.py` 即可用标准库复查固定排序，输出可与[逐站记录](p276-280/逐站记录.json)对照。组件实验用 Docling 解析十份重建的 DOCX，用 Qdrant 检索，再由 Haystack 串联组包与核验。
 
-组件历史记录原样保留，旧脚本将课件 P280 列出的三个包版本直接写入 `packages`，历史运行环境未核实。复跑记录将课件环境 `course_target` 与实测环境 `runtime` 分列。程序核对已导入模块的文件与安装元数据，无法唯一确定发行包时在 `distribution_by_import` 中记为 `null`。复跑的八组候选次序、证据与分项判定均与历史记录一致，点积分数最大绝对差约为 1.11 × 10⁻¹⁶。
+两条路径改变事故日的时点不同。固定排序在筛选前修改工单副本。组件实验的 `before_effective` 与 `on_effective` 都从同一索引取回 8 月 20 日的工单，组包时才将 8 月 14 日或 15 日写入正式证据副本。可依次查看 `search.candidates`、`pack.overrides` 和 `pack.evidence`。两组的可知截止日均为 8 月 24 日。
 
-在独立的 Python 3.12 环境中可从仓库根执行以下命令，结果写入当前目录的 `contract.json`。这些版本来自本次重建复跑，未锁定间接依赖。
+组件记录中，`course_target` 是课件 P280 列出的 Windows 环境，`runtime` 是本次复跑的 macOS 环境。程序按实际导入的文件核对安装包，无法唯一确认时在 `distribution_by_import` 中记为 `null`。
+
+在独立的 Python 3.12 环境中从仓库根目录执行以下命令，结果写入 `contract.json`。以下版本取自本次复跑，未锁定间接依赖。
 
 ```sh
 python -m pip install "docling-slim[format-docx]==2.148.0" python-docx==1.2.0 qdrant-client==1.20.0 haystack-ai==3.4.1
 python hw8/p276-280/components.py
 ```
 
-其余实验在独立工作目录输出 JSON。P95 使用 NumPy；模型实验使用 CUDA。预训练权重放在工作目录下的 `models/<模型名>/`，`source_revision` 填归档记录对应的修订号。P134 还需把课程 `correct_translations.json` 放在工作目录。P101 默认四路，双路使用 `--pilot-two-path`。
+## 复跑记忆与检索实验
 
-<details>
-<summary>逐页笔记（20 份）</summary>
+其余程序将 JSON 写入当前工作目录。P95 使用 NumPy。模型实验使用 CUDA，预训练权重放在 `models/<模型名>/`，同目录的 `source_revision` 文件填写归档记录中的修订号。P134 还需将课程原件 `correct_translations.json` 放在工作目录。
 
-| 课件页 | 逐页笔记 |
-|---|---|
-| P54 | [怎样公平比较 Engram 查表与扩大模型](p54/回答.md) |
-| P57 | [相同短语读到同一行，为什么对两段话影响不同](p57/回答.md) |
-| P60 | [只改前文，为什么 Engram 的地址和门值都没有动](p60/回答.md) |
-| P62 | [关闭训练好的查找表，能说明什么](p62/回答.md) |
-| P70 | [有 KV 缓存以后，为什么历史越长生成仍可能越慢](p70/回答.md) |
-| P86 | [一百万词元中藏一百个号码，怎样检验记忆容量](p86/回答.md) |
-| P91 | [问题放在手册前面，还能共享手册的 KV 吗](p91/回答.md) |
-| P92 | [外部 KV 缓存命中后，首词为什么反而更慢](p92/回答.md) |
-| P95 | [能记住开关奇偶，能记住一万条临时联系方式吗](p95/回答.md) |
-| P101 | [多路写入与定向修订，分别改善了哪一步](p101/回答.md) |
-| P102 | [事件流设备与编号查询系统应怎样分配记忆](p102/回答.md) |
-| P134 | [从公开评测到中文检索，2026 年的嵌入模型怎样选](p134/回答.md) |
-| P174 | [百万段翻译记忆库，应把长上下文放在哪一层](p174/回答.md) |
-| P188 | [临床指南问答何时应追加一次检索](p188/回答.md) |
-| P276 | [C-240 的补充协议在哪一步从检索中消失](p276/回答.md) |
-| P277 | [A1 已经排在第二，为什么费用仍要待核](p277/回答.md) |
-| P278 | [相同的“费用待核验”，如何区分两种故障](p278/回答.md) |
-| P279 | [历史回放和一线查询也应该补回 A1 吗](p279/回答.md) |
-| P280 | [怎样从五组日志复核合同费用实验](p280/回答.md) |
-| P281 | [A1 已在证据包里，下一次只改什么](p281/回答.md) |
-
-</details>
+P101 使用 `fla` 0.6.1。直接运行 `state_updates.py` 即可复跑 Mamba-3 四路写入与 RWKV-7 的对照及消融，结果写入 `four_path.json`。脚本优先从工作目录读取 `mamba_reference_test.py`，缺失时从固定提交下载，并核对 SHA-256。

@@ -40,3 +40,22 @@ gemini-code-*.md
 /hw4/p15/HANDOFF.md
 /course-archive.bundle
 /归档说明.md
+
+# Local P15 comparisons and diagnostics
+/hw4/p15/backend_difference.py
+/hw4/p15/backend-difference.json
+/hw4/p15/score_archive.py
+/hw4/p15/archive-score.json
+/hw4/p15/instructions-qwen.json
+/hw4/p15/instructions-smollm.json
+/hw4/p15/qwen.json
+/hw4/p15/smollm.json
+
+# Page drafts consolidated into reports and superseded experiment exports
+/hw5/p226/研究报告.pdf
+/hw[678]/p*/回答.md
+/l6/p124/回答.md
+/l6/p137/回答.md
+/l6/p169-173/回答.md
+/hw8/p101/状态读回.json
+/hw8/p276-280/组件重建记录.json

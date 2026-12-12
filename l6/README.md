@@ -8,22 +8,20 @@
 | P169–173 | [Apple Vision](p169-173/read.swift) | [原图坐标和错行对照](p169-173/影像读取记录.json) |
 | P169–173 | [OCR 与视觉模型](p169-173/document_routes.py) | [九页、十九字段](p169-173/两种读取路线.json) |
 
-在仓库根目录运行 `python3 l6/p124/recovery.py`，程序使用临时数据库并把记录输出到标准输出。
+## 复跑说明
 
-影像取自第六讲课件中的 `ppt/media/image12.png`、`ppt/media/image13.png`，在工作目录中分别命名为 `l6-p170.png`、`l6-p171.png`。九页实验还读取字体 `NotoSansCJKsc-Regular.otf` 与 `models/Qwen2.5-VL-3B-Instruct/` 下的权重及 `source_revision`。
+在仓库根目录运行 `python3 l6/p124/recovery.py`，程序使用临时 SQLite 数据库并把事务记录输出到标准输出。审批和恢复机制的延伸阅读包括 [Claude Code 钩子](https://code.claude.com/docs/en/hooks)、[DeepSeek Harness 固定版本](https://github.com/deepseek-ai/deepseek-harness/tree/4b399c39a6d1479cd84ca591b4d7c88e24d38a96)和 [LangGraph 持久化机制](https://docs.langchain.com/oss/python/langgraph/persistence)。
 
-<details>
-<summary>逐页笔记（8 份）</summary>
+影像取自第六讲课件中的 `ppt/media/image12.png`、`ppt/media/image13.png`，在工作目录中分别命名为 `l6-p170.png`、`l6-p171.png`。在 macOS 上运行 `read.swift` 时，按此顺序传入两张原图的路径。
 
-| 课件页 | 逐页笔记 |
+九页实验用 RapidOCR 按行配对，并用 Qwen2.5-VL-3B-Instruct 直接读取字段。运行 `document_routes.py` 需要 CUDA、工作目录中的字体 `NotoSansCJKsc-Regular.otf` 与 `models/Qwen2.5-VL-3B-Instruct/` 下的权重及 `source_revision`。结果写入 `document.json`。文档理解的相关研究可参阅 [LayoutLMv3](https://arxiv.org/abs/2204.08387) 和 [Donut](https://arxiv.org/abs/2111.15664)。
+
+## 独立思考题
+
+| 课件页 | 题目 |
 |---|---|
 | P32 | [记忆读取能否像 Toolformer 的工具调用一样筛选](p32/回答.md) |
 | P69 | [调研翻译系统时，不同视角应补出哪些问题](p69/回答.md) |
 | P73 | [只够再做一组电池实验，优先提指标还是分清批次效应](p73/回答.md) |
 | P91 | [操作超时再试一次，怎样判断是否幂等](p91/回答.md) |
 | P115 | [同一份费用草稿怎样经过两种智能体支架](p115/回答.md) |
-| P124 | [拒绝、丢回执和金额变化，怎样验收一份费用草稿](p124/回答.md) |
-| P137 | [工作流重启以后，哪些分支需要再执行](p137/回答.md) |
-| P169–173 | [工单金额都读对了，为什么还要核对它们属于哪一行](p169-173/回答.md) |
-
-</details>
