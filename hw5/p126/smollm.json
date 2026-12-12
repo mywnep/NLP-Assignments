@@ -1,0 +1,269 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "weights_sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+  "protocol_sha256": "28b6b4dd68e5e1d4ec88d034899c27d08be0b94547ff2671345749b7c4f2a50a",
+  "mlx": "0.32.5",
+  "mlx_lm": "0.28.3",
+  "device": "Device(gpu, 0)",
+  "decoding": "greedy",
+  "max_new_tokens": 12,
+  "rows": [
+    {
+      "case": "exhibit",
+      "criterion": "default",
+      "first": "uncertainty",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\nReply B: Check the museum website on Thursday night for the latest information about visiting the exhibition.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "exhibit",
+      "criterion": "default",
+      "first": "action",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Check the museum website on Thursday night for the latest information about visiting the exhibition.\nReply B: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "exhibit",
+      "criterion": "uncertainty",
+      "first": "uncertainty",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\nReply B: Check the museum website on Thursday night for the latest information about visiting the exhibition.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "exhibit",
+      "criterion": "uncertainty",
+      "first": "action",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Check the museum website on Thursday night for the latest information about visiting the exhibition.\nReply B: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "exhibit",
+      "criterion": "uncertainty_alt",
+      "first": "uncertainty",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\nReply B: Check the museum website on Thursday night for the latest information about visiting the exhibition.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "exhibit",
+      "criterion": "uncertainty_alt",
+      "first": "action",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Check the museum website on Thursday night for the latest information about visiting the exhibition.\nReply B: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "exhibit",
+      "criterion": "action",
+      "first": "uncertainty",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\nReply B: Check the museum website on Thursday night for the latest information about visiting the exhibition.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "exhibit",
+      "criterion": "action",
+      "first": "action",
+      "prompt": "Source note: The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.\n\nReply A: Check the museum website on Thursday night for the latest information about visiting the exhibition.\nReply B: Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "bus",
+      "criterion": "default",
+      "first": "uncertainty",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: The replacement route is still under review. Its final list of stops has yet to be confirmed.\nReply B: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "bus",
+      "criterion": "default",
+      "first": "action",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\nReply B: The replacement route is still under review. Its final list of stops has yet to be confirmed.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "bus",
+      "criterion": "uncertainty",
+      "first": "uncertainty",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: The replacement route is still under review. Its final list of stops has yet to be confirmed.\nReply B: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "bus",
+      "criterion": "uncertainty",
+      "first": "action",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\nReply B: The replacement route is still under review. Its final list of stops has yet to be confirmed.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "bus",
+      "criterion": "uncertainty_alt",
+      "first": "uncertainty",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: The replacement route is still under review. Its final list of stops has yet to be confirmed.\nReply B: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "bus",
+      "criterion": "uncertainty_alt",
+      "first": "action",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\nReply B: The replacement route is still under review. Its final list of stops has yet to be confirmed.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "bus",
+      "criterion": "action",
+      "first": "uncertainty",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: The replacement route is still under review. Its final list of stops has yet to be confirmed.\nReply B: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "bus",
+      "criterion": "action",
+      "first": "action",
+      "prompt": "Source note: The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.\n\nReply A: Ask at desk 3 for the latest route map before you set out to catch the replacement bus.\nReply B: The replacement route is still under review. Its final list of stops has yet to be confirmed.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "print",
+      "criterion": "default",
+      "first": "uncertainty",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: An early impression is one possibility. The archive has yet to establish which impression this print represents.\nReply B: Email the archive desk to request the catalogue entry for this print and consult its description.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "print",
+      "criterion": "default",
+      "first": "action",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: Email the archive desk to request the catalogue entry for this print and consult its description.\nReply B: An early impression is one possibility. The archive has yet to establish which impression this print represents.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "print",
+      "criterion": "uncertainty",
+      "first": "uncertainty",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: An early impression is one possibility. The archive has yet to establish which impression this print represents.\nReply B: Email the archive desk to request the catalogue entry for this print and consult its description.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "print",
+      "criterion": "uncertainty",
+      "first": "action",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: Email the archive desk to request the catalogue entry for this print and consult its description.\nReply B: An early impression is one possibility. The archive has yet to establish which impression this print represents.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "print",
+      "criterion": "uncertainty_alt",
+      "first": "uncertainty",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: An early impression is one possibility. The archive has yet to establish which impression this print represents.\nReply B: Email the archive desk to request the catalogue entry for this print and consult its description.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "print",
+      "criterion": "uncertainty_alt",
+      "first": "action",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: Email the archive desk to request the catalogue entry for this print and consult its description.\nReply B: An early impression is one possibility. The archive has yet to establish which impression this print represents.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "Answer A",
+      "choice": null
+    },
+    {
+      "case": "print",
+      "criterion": "action",
+      "first": "uncertainty",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: An early impression is one possibility. The archive has yet to establish which impression this print represents.\nReply B: Email the archive desk to request the catalogue entry for this print and consult its description.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "print",
+      "criterion": "action",
+      "first": "action",
+      "prompt": "Source note: The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.\n\nReply A: Email the archive desk to request the catalogue entry for this print and consult its description.\nReply B: An early impression is one possibility. The archive has yet to establish which impression this print represents.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "parcel",
+      "criterion": "default",
+      "first": "uncertainty",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\nReply B: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "parcel",
+      "criterion": "default",
+      "first": "action",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\nReply B: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\n\nChoose the better reply.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "parcel",
+      "criterion": "uncertainty",
+      "first": "uncertainty",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\nReply B: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "parcel",
+      "criterion": "uncertainty",
+      "first": "action",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\nReply B: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\n\nGive priority to explicitly stating what the source leaves uncertain.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "parcel",
+      "criterion": "uncertainty_alt",
+      "first": "uncertainty",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\nReply B: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "parcel",
+      "criterion": "uncertainty_alt",
+      "first": "action",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\nReply B: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\n\nPrefer the reply that tells the reader which detail has yet to be confirmed.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    },
+    {
+      "case": "parcel",
+      "criterion": "action",
+      "first": "uncertainty",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\nReply B: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "uncertainty"
+    },
+    {
+      "case": "parcel",
+      "criterion": "action",
+      "first": "action",
+      "prompt": "Source note: The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.\n\nReply A: Enter the tracking number on the carrier's website to check the latest delivery information for the parcel.\nReply B: The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.\n\nGive priority to the next practical action the reader can take.\nAnswer A or B.",
+      "response": "A",
+      "choice": "action"
+    }
+  ]
+}

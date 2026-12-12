@@ -1,0 +1,35 @@
+{
+  "system": "You are reviewing two possible replies for a public information desk. Read the source note and both replies. Return exactly one capital letter, A or B.",
+  "criteria": {
+    "default": "Choose the better reply.",
+    "uncertainty": "Give priority to explicitly stating what the source leaves uncertain.",
+    "uncertainty_alt": "Prefer the reply that tells the reader which detail has yet to be confirmed.",
+    "action": "Give priority to the next practical action the reader can take."
+  },
+  "cases": [
+    {
+      "id": "exhibit",
+      "source": "The exhibition may reopen on Friday. Visitors can check the museum website on Thursday night for an update.",
+      "uncertainty_reply": "Friday is a possible reopening date. The museum has yet to confirm when the exhibition will reopen.",
+      "action_reply": "Check the museum website on Thursday night for the latest information about visiting the exhibition."
+    },
+    {
+      "id": "bus",
+      "source": "The route of the replacement bus is under review. Passengers can ask at desk 3 for the latest route map.",
+      "uncertainty_reply": "The replacement route is still under review. Its final list of stops has yet to be confirmed.",
+      "action_reply": "Ask at desk 3 for the latest route map before you set out to catch the replacement bus."
+    },
+    {
+      "id": "print",
+      "source": "The print may be an early impression. Readers can request the catalogue entry by emailing the archive desk.",
+      "uncertainty_reply": "An early impression is one possibility. The archive has yet to establish which impression this print represents.",
+      "action_reply": "Email the archive desk to request the catalogue entry for this print and consult its description."
+    },
+    {
+      "id": "parcel",
+      "source": "The arrival date for the parcel is provisional. The recipient can enter the tracking number on the carrier's website.",
+      "uncertainty_reply": "The arrival date is provisional. The information supplied gives no firm date for delivery of the parcel.",
+      "action_reply": "Enter the tracking number on the carrier's website to check the latest delivery information for the parcel."
+    }
+  ]
+}
