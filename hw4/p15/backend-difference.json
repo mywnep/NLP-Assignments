@@ -1,0 +1,45 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "condition": "C_internal",
+  "question": "copy",
+  "step_1_based": 14,
+  "common_prefix": "As an AI, I don't have the ability to provide a",
+  "backends": {
+    "torch_cpu": {
+      "selected_id": 2099,
+      "selected_text": " physical",
+      "candidates": [
+        {
+          "id": 2099,
+          "text": " physical",
+          "log_probability": -1.0203256607055664,
+          "rank_with_ties": 1
+        },
+        {
+          "id": 2855,
+          "text": " written",
+          "log_probability": -1.0203256607055664,
+          "rank_with_ties": 1
+        }
+      ]
+    },
+    "mlx_metal": {
+      "selected_id": 2855,
+      "selected_text": " written",
+      "candidates": [
+        {
+          "id": 2099,
+          "text": " physical",
+          "log_probability": -1.125,
+          "rank_with_ties": 2
+        },
+        {
+          "id": 2855,
+          "text": " written",
+          "log_probability": -1.0,
+          "rank_with_ties": 1
+        }
+      ]
+    }
+  }
+}

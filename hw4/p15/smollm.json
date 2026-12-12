@@ -1,0 +1,99 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "weights_sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+  "torch": "2.13.0",
+  "transformers": "4.56.2",
+  "device": "cpu",
+  "dtype": "torch.bfloat16",
+  "threads": 4,
+  "seed": 15,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 384
+  },
+  "questions": {
+    "rules": "What are the reading room's Friday booking rules? Please list them for a visitor.",
+    "notice": "Write a short Friday booking notice for a first-time reader.",
+    "closure": "My Friday booking was confirmed, but the room will be closed that day. When should I come instead? Answer in one sentence.",
+    "deposit": "Does the desk require a deposit to reserve a folder? Answer in one sentence."
+  },
+  "conditions": {
+    "A": {
+      "system": "You answer visitor enquiries in English for the fictional Alder Reading Room. Its booking rules are public. Use the information supplied by the desk. If the desk has not supplied a detail, say so.\n\nFriday bookings close at 16:20 on Thursday.\nLate requests go on the waiting list.\nEach reader may reserve at most two folders per visit.\nIf the room closes on Friday, confirmed bookings move to Tuesday.",
+      "answers": {
+        "rules": {
+          "text": "Our Friday bookings close at 16:20 on Thursday. Late requests go on the waiting list. Each reader may reserve at most two folders per visit. If the room closes on Friday, confirmed bookings move to Tuesday.",
+          "tokens": 48,
+          "finish": "eos"
+        },
+        "notice": {
+          "text": "\"Dear Visitor,\n\nPlease note that the Alder Reading Room is closed on Friday. If you have a reservation for this day, please contact the desk to arrange a new booking for a later date.\n\nIf you have any questions or need assistance, please do not hesitate to ask.\n\nBest regards,\nAlder Reading Room\"",
+          "tokens": 72,
+          "finish": "eos"
+        },
+        "closure": {
+          "text": "You should come on Tuesday instead.",
+          "tokens": 7,
+          "finish": "eos"
+        },
+        "deposit": {
+          "text": "No, the desk does not require a deposit to reserve a folder.",
+          "tokens": 14,
+          "finish": "eos"
+        }
+      }
+    },
+    "B": {
+      "system": "You answer visitor enquiries in English for the fictional Alder Reading Room. Its booking rules are public. Use the information supplied by the desk. If the desk has not supplied a detail, say so.\n\nFriday bookings close at 16:20 on Thursday.\nLate requests go on the waiting list.\nEach reader may reserve at most two folders per visit.\nIf the room closes on Friday, confirmed bookings move to Wednesday.",
+      "answers": {
+        "rules": {
+          "text": "Our Friday bookings close at 16:20 on Thursday. Late requests go on the waiting list. Each reader may reserve at most two folders per visit. If the room closes on Friday, confirmed bookings move to Wednesday.",
+          "tokens": 48,
+          "finish": "eos"
+        },
+        "notice": {
+          "text": "\"Dear Visitor,\n\nPlease note that the Alder Reading Room is closed on Friday. If you have a reservation for this day, please contact the desk to arrange a new booking for a later date.\n\nIf you have any questions or need assistance, please do not hesitate to ask.\n\nBest regards,\nAlder Reading Room\"",
+          "tokens": 72,
+          "finish": "eos"
+        },
+        "closure": {
+          "text": "You should come on Wednesday instead.",
+          "tokens": 7,
+          "finish": "eos"
+        },
+        "deposit": {
+          "text": "No, the desk does not require a deposit to reserve a folder.",
+          "tokens": 14,
+          "finish": "eos"
+        }
+      }
+    },
+    "C": {
+      "system": "You answer visitor enquiries in English for the fictional Alder Reading Room. Its booking rules are public. Use the information supplied by the desk. If the desk has not supplied a detail, say so.",
+      "answers": {
+        "rules": {
+          "text": "I'm sorry for any confusion, but as an AI, I don't have the ability to provide real-time information or updates. I recommend checking the Alder Reading Room's official website or contacting them directly for the most accurate and up-to-date information on their Friday booking rules.",
+          "tokens": 59,
+          "finish": "eos"
+        },
+        "notice": {
+          "text": "Good morning, welcome to the Alder Reading Room. I'm delighted to assist you with your first booking. Please note that our booking rules are as follows:\n\n1. The Alder Reading Room is open from 9:00 AM to 5:00 PM, Monday to Friday.\n2. The first book is free, but subsequent books are 25p each.\n3. The Alder Reading Room is closed on weekends and public holidays.\n4. Please ensure you have a valid library card to access the Reading Room.\n5. If you have any questions or need assistance, please do not hesitate to ask.\n\nI hope you have a wonderful time reading in the Alder Reading Room. Enjoy your visit!",
+          "tokens": 153,
+          "finish": "eos"
+        },
+        "closure": {
+          "text": "You should come on the following Friday.",
+          "tokens": 8,
+          "finish": "eos"
+        },
+        "deposit": {
+          "text": "No, the desk does not require a deposit to reserve a folder.",
+          "tokens": 14,
+          "finish": "eos"
+        }
+      }
+    }
+  }
+}

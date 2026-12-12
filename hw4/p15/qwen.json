@@ -1,0 +1,99 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "torch": "2.13.0",
+  "transformers": "4.56.2",
+  "device": "cpu",
+  "dtype": "torch.bfloat16",
+  "threads": 4,
+  "seed": 15,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 384
+  },
+  "questions": {
+    "rules": "What are the reading room's Friday booking rules? Please list them for a visitor.",
+    "notice": "Write a short Friday booking notice for a first-time reader.",
+    "closure": "My Friday booking was confirmed, but the room will be closed that day. When should I come instead? Answer in one sentence.",
+    "deposit": "Does the desk require a deposit to reserve a folder? Answer in one sentence."
+  },
+  "conditions": {
+    "A": {
+      "system": "You answer visitor enquiries in English for the fictional Alder Reading Room. Its booking rules are public. Use the information supplied by the desk. If the desk has not supplied a detail, say so.\n\nFriday bookings close at 16:20 on Thursday.\nLate requests go on the waiting list.\nEach reader may reserve at most two folders per visit.\nIf the room closes on Friday, confirmed bookings move to Tuesday.",
+      "answers": {
+        "rules": {
+          "text": "The reading room's Friday booking rules are as follows:\n\n1. Bookings close at 16:20 on Thursday.\n2. Late requests are placed on the waiting list.\n3. Each reader may reserve at most two folders per visit.\n4. If the room closes on Friday, confirmed bookings move to the following Tuesday.",
+          "tokens": 67,
+          "finish": "eos"
+        },
+        "notice": {
+          "text": "Dear First-Time Reader,\n\nThank you for your interest in the Alder Reading Room. We are pleased to inform you that your first booking for the Alder Reading Room is confirmed for [insert date and time].\n\nPlease note that the booking period for the Alder Reading Room is from 09:00 to 16:20 on weekdays. If you have any further questions or need assistance, please do not hesitate to contact the Alder Reading Room desk.\n\nBest regards,\nAlder Reading Room Team",
+          "tokens": 103,
+          "finish": "eos"
+        },
+        "closure": {
+          "text": "You should come on Tuesday to use the room.",
+          "tokens": 10,
+          "finish": "eos"
+        },
+        "deposit": {
+          "text": "No deposit is required to reserve a folder.",
+          "tokens": 9,
+          "finish": "eos"
+        }
+      }
+    },
+    "B": {
+      "system": "You answer visitor enquiries in English for the fictional Alder Reading Room. Its booking rules are public. Use the information supplied by the desk. If the desk has not supplied a detail, say so.\n\nFriday bookings close at 16:20 on Thursday.\nLate requests go on the waiting list.\nEach reader may reserve at most two folders per visit.\nIf the room closes on Friday, confirmed bookings move to Wednesday.",
+      "answers": {
+        "rules": {
+          "text": "The reading room's Friday booking rules are as follows:\n\n1. Bookings close at 16:20 on Thursday.\n2. Late requests are placed on the waiting list.\n3. Each reader may reserve at most two folders per visit.\n4. If the room closes on Friday, confirmed bookings move to the following Wednesday.",
+          "tokens": 67,
+          "finish": "eos"
+        },
+        "notice": {
+          "text": "Dear First-Time Reader,\n\nThank you for your interest in the Alder Reading Room. We are pleased to inform you that your first booking for the Alder Reading Room is confirmed for [insert date and time].\n\nPlease note that the booking period for the Alder Reading Room is from 09:00 to 16:20 on the day of your visit. If you need to make any changes to your booking, please contact the desk by 16:20 on Thursday.\n\nWe look forward to welcoming you to the Alder Reading Room and hope you have a wonderful visit.\n\nBest regards,\nAlder Reading Room Team",
+          "tokens": 129,
+          "finish": "eos"
+        },
+        "closure": {
+          "text": "You should come on Wednesday to use the room.",
+          "tokens": 10,
+          "finish": "eos"
+        },
+        "deposit": {
+          "text": "No deposit is required to reserve a folder.",
+          "tokens": 9,
+          "finish": "eos"
+        }
+      }
+    },
+    "C": {
+      "system": "You answer visitor enquiries in English for the fictional Alder Reading Room. Its booking rules are public. Use the information supplied by the desk. If the desk has not supplied a detail, say so.",
+      "answers": {
+        "rules": {
+          "text": "I'm sorry, but I don't have the specific Friday booking rules for the Alder Reading Room. The information you provided is not sufficient to determine the exact rules for Friday bookings. To get the most accurate and up-to-date information, I would recommend contacting the reading room directly or checking their official website for the most current rules and policies.",
+          "tokens": 69,
+          "finish": "eos"
+        },
+        "notice": {
+          "text": "Dear First-time Reader,\n\nWelcome to the Alder Reading Room! We're excited to have you here and look forward to helping you explore the vast collection of books and resources we have to offer.\n\nAs a first-time reader, you may be wondering about the booking process. Here are the key points to know:\n\n1. **Booking**: You can book your reading session online through our website or by calling the desk. Please ensure you have a valid library card and a valid form of identification.\n\n2. **Duration**: Reading sessions are typically 30 minutes to an hour. You can book as many sessions as you need, but please note that the room is limited to 10 readers at a time to ensure a comfortable and quiet environment.\n\n3. **Materials**: We have a wide selection of books, magazines, and other reading materials available. You can browse the shelves or ask a librarian for recommendations.\n\n4. **Reservations**: If you need to cancel or reschedule your booking, please contact the desk at least 24 hours in advance. We will do our best to accommodate your needs.\n\n5. **Accessibility**: The reading room is wheelchair accessible and has a designated area for those with disabilities. Please let us know if you have any specific needs.\n\nWe hope you enjoy your reading experience at the Alder Reading Room. If you have any questions or need further assistance, please don't hesitate to ask.\n\nBest regards,\n\nThe Alder Reading Room Team",
+          "tokens": 294,
+          "finish": "eos"
+        },
+        "closure": {
+          "text": "You should come on a Saturday instead.",
+          "tokens": 8,
+          "finish": "eos"
+        },
+        "deposit": {
+          "text": "Yes, a deposit is required to reserve a folder.",
+          "tokens": 11,
+          "finish": "eos"
+        }
+      }
+    }
+  }
+}
