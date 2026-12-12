@@ -65,24 +65,30 @@ def service_example(path):
     db = connect(path)
     events = []
     review(db, "normal/v1", PAYLOAD, SNAP)
-    assert submit(db, events, "normal-1", "normal/v1", PAYLOAD, SNAP) == "normal/v1"
+    result = submit(db, events, "normal-1", "normal/v1", PAYLOAD, SNAP)
+    assert result == "normal/v1"
     review(db, "denied/v1", PAYLOAD, SNAP, "refused")
-    assert submit(db, events, "denied-1", "denied/v1", PAYLOAD, SNAP) == "denied"
+    result = submit(db, events, "denied-1", "denied/v1", PAYLOAD, SNAP)
+    assert result == "denied"
     denied_rows = db.execute("select count(*) from ledger where k='denied/v1'").fetchone()[0]
     assert denied_rows == 0
     events.append(["lookup", "denied/v1", denied_rows])
     review(db, "draft/v1", PAYLOAD, SNAP)
-    assert submit(db, events, "write-1", "draft/v1", PAYLOAD, SNAP, lose_receipt=True) == "unknown"
+    result = submit(db, events, "write-1", "draft/v1", PAYLOAD, SNAP, lose_receipt=True)
+    assert result == "unknown"
     db.close()
     db = connect(path)
     old = db.execute("select digest from ledger where k='draft/v1'").fetchone()
     events.append(["lookup", "draft/v1", old[0]])
     assert old[0] == digest(PAYLOAD)
-    assert submit(db, events, "write-2", "draft/v1", PAYLOAD, SNAP) == "draft/v1"
+    result = submit(db, events, "write-2", "draft/v1", PAYLOAD, SNAP)
+    assert result == "draft/v1"
     changed = {**PAYLOAD, "parts": ["集团", 5000]}
-    assert submit(db, events, "changed-1", "draft/v1", changed, SNAP) == "denied"
+    result = submit(db, events, "changed-1", "draft/v1", changed, SNAP)
+    assert result == "denied"
     review(db, "draft/v2", changed, SNAP)
-    assert submit(db, events, "changed-2", "draft/v2", changed, SNAP) == "draft/v2"
+    result = submit(db, events, "changed-2", "draft/v2", changed, SNAP)
+    assert result == "draft/v2"
     ledger = [list(row) for row in db.execute("select k,digest,snapshot,payload from ledger order by k")]
     assert [r[0] for r in ledger] == ["draft/v1", "draft/v2", "normal/v1"]
     db.close()
@@ -111,15 +117,19 @@ def purchase_example(path):
             read(source, 2, "已经核对交期")
     preview = {"recipient": "采购经办", "body": "请复核报价与交期。"}
     review(db, "send/v1", preview, "vendor/v1")
-    assert submit(db, events, "no-role", "send/v1", preview, "vendor/v1", allowed=False) == "denied"
-    assert submit(db, events, "new-evidence", "send/v1", preview, "vendor/v2") == "denied"
-    assert submit(db, events, "send-1", "send/v1", preview, "vendor/v1", lose_receipt=True) == "unknown"
+    result = submit(db, events, "no-role", "send/v1", preview, "vendor/v1", allowed=False)
+    assert result == "denied"
+    result = submit(db, events, "new-evidence", "send/v1", preview, "vendor/v2")
+    assert result == "denied"
+    result = submit(db, events, "send-1", "send/v1", preview, "vendor/v1", lose_receipt=True)
+    assert result == "unknown"
     db.close()
     db = connect(path)
     receipt = db.execute("select digest from ledger where k='send/v1'").fetchone()
     events.append(["lookup", "send/v1", receipt[0]])
     assert receipt[0] == digest(preview)
-    assert submit(db, events, "send-2", "send/v1", preview, "vendor/v1") == "send/v1"
+    result = submit(db, events, "send-2", "send/v1", preview, "vendor/v1")
+    assert result == "send/v1"
     rows = db.execute("select k,snapshot from ledger").fetchall()
     assert rows == [("send/v1", "vendor/v1")]
     db.close()
