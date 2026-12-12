@@ -1,0 +1,289 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "lengths": [
+    {
+      "prefix_tokens": 128,
+      "cache_bytes": 1572864,
+      "trials": [
+        {
+          "full_ms": 8.11650699688471,
+          "host_reload_and_append_ms": 36.27941599916085,
+          "resident_one_token_ms": 6.380064998666057,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 6.936554000276374,
+          "host_reload_and_append_ms": 6.869761997222668,
+          "resident_one_token_ms": 6.186374997923849,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 6.973780000407714,
+          "host_reload_and_append_ms": 6.7692440024984535,
+          "resident_one_token_ms": 6.053861998225329,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 6.902645996888168,
+          "host_reload_and_append_ms": 6.783142001950182,
+          "resident_one_token_ms": 6.091098999604583,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 6.916168000316247,
+          "host_reload_and_append_ms": 6.733605001500109,
+          "resident_one_token_ms": 6.112476003181655,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 6.901720997120719,
+          "host_reload_and_append_ms": 6.718581000313861,
+          "resident_one_token_ms": 6.094704000133788,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 6.921592001162935,
+          "host_reload_and_append_ms": 6.676272001641337,
+          "resident_one_token_ms": 6.054515000869287,
+          "same_top_id": true
+        }
+      ],
+      "median_ms": {
+        "full_ms": 6.921592001162935,
+        "host_reload_and_append_ms": 6.7692440024984535,
+        "resident_one_token_ms": 6.094704000133788
+      }
+    },
+    {
+      "prefix_tokens": 1024,
+      "cache_bytes": 12582912,
+      "trials": [
+        {
+          "full_ms": 24.067653001111466,
+          "host_reload_and_append_ms": 13.89003299846081,
+          "resident_one_token_ms": 6.313015001069289,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 24.0041859979101,
+          "host_reload_and_append_ms": 8.095110999420285,
+          "resident_one_token_ms": 6.406560001778416,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 22.273119000601582,
+          "host_reload_and_append_ms": 8.238286998675903,
+          "resident_one_token_ms": 6.334052999591222,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 22.142014000564814,
+          "host_reload_and_append_ms": 7.924300000013318,
+          "resident_one_token_ms": 6.241269999009091,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 22.09280200258945,
+          "host_reload_and_append_ms": 7.88231400292716,
+          "resident_one_token_ms": 6.199161998665659,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 22.134679998998763,
+          "host_reload_and_append_ms": 7.899049000116065,
+          "resident_one_token_ms": 6.234383999981219,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 22.116849999292754,
+          "host_reload_and_append_ms": 7.850998998037539,
+          "resident_one_token_ms": 6.236356999579584,
+          "same_top_id": true
+        }
+      ],
+      "median_ms": {
+        "full_ms": 22.142014000564814,
+        "host_reload_and_append_ms": 7.924300000013318,
+        "resident_one_token_ms": 6.241269999009091
+      }
+    },
+    {
+      "prefix_tokens": 4096,
+      "cache_bytes": 50331648,
+      "trials": [
+        {
+          "full_ms": 88.89509400250972,
+          "host_reload_and_append_ms": 12.267899001017213,
+          "resident_one_token_ms": 6.383379000908462,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 88.72054499806836,
+          "host_reload_and_append_ms": 11.694609998812666,
+          "resident_one_token_ms": 6.349572002363857,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 89.07625100255245,
+          "host_reload_and_append_ms": 11.879784000484506,
+          "resident_one_token_ms": 6.318857998849126,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 88.7633639977139,
+          "host_reload_and_append_ms": 11.703503998433007,
+          "resident_one_token_ms": 6.3507769991701934,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 88.59925899741938,
+          "host_reload_and_append_ms": 11.823652999737533,
+          "resident_one_token_ms": 6.277945001784246,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 88.77742800177657,
+          "host_reload_and_append_ms": 11.726193999493262,
+          "resident_one_token_ms": 6.304917998932069,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 88.97999799955869,
+          "host_reload_and_append_ms": 11.836162997497013,
+          "resident_one_token_ms": 6.354549001116538,
+          "same_top_id": true
+        }
+      ],
+      "median_ms": {
+        "full_ms": 88.77742800177657,
+        "host_reload_and_append_ms": 11.823652999737533,
+        "resident_one_token_ms": 6.349572002363857
+      }
+    },
+    {
+      "prefix_tokens": 12288,
+      "cache_bytes": 150994944,
+      "trials": [
+        {
+          "full_ms": 358.9384879996942,
+          "host_reload_and_append_ms": 18.524005001381738,
+          "resident_one_token_ms": 6.31609800257138,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 357.8800360010064,
+          "host_reload_and_append_ms": 18.445893001626246,
+          "resident_one_token_ms": 6.5164859988726676,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 358.3367740029644,
+          "host_reload_and_append_ms": 19.470156999886967,
+          "resident_one_token_ms": 6.385992001014529,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 358.0502350014285,
+          "host_reload_and_append_ms": 18.452937998517882,
+          "resident_one_token_ms": 6.479242001660168,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 357.759732996783,
+          "host_reload_and_append_ms": 18.97883399942657,
+          "resident_one_token_ms": 6.394216001353925,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 358.0284540003049,
+          "host_reload_and_append_ms": 19.31174700075644,
+          "resident_one_token_ms": 6.606861999898683,
+          "same_top_id": true
+        },
+        {
+          "full_ms": 358.3525610010838,
+          "host_reload_and_append_ms": 18.931724000140093,
+          "resident_one_token_ms": 6.312086999969324,
+          "same_top_id": true
+        }
+      ],
+      "median_ms": {
+        "full_ms": 358.0502350014285,
+        "host_reload_and_append_ms": 18.931724000140093,
+        "resident_one_token_ms": 6.394216001353925
+      }
+    }
+  ],
+  "order": {
+    "manual_first": {
+      "shared_token_prefix": 12,
+      "manual_length": 12,
+      "question_lengths": [
+        5,
+        5
+      ],
+      "max_key_diff_by_layer": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "question_first": {
+      "shared_token_prefix": 0,
+      "manual_length": 12,
+      "question_lengths": [
+        5,
+        5
+      ],
+      "max_key_diff_by_layer": [
+        0.0,
+        0.83984375,
+        0.5625,
+        0.71875,
+        1.0625,
+        1.3515625,
+        1.421875,
+        1.015625,
+        1.625,
+        4.2421875,
+        2.234375,
+        3.0,
+        3.3359375,
+        2.7734375,
+        2.76171875,
+        4.9375,
+        2.8125,
+        2.1640625,
+        3.609375,
+        3.21875,
+        4.0546875,
+        3.0625,
+        2.40625,
+        3.296875
+      ]
+    }
+  },
+  "host_cache": "pageable host RAM, no network or disk"
+}
