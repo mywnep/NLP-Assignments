@@ -1,6 +1,7 @@
 """Compare English-only term retrieval with supplied terms on the original six items."""
 
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -29,6 +30,35 @@ GOLD = {
 SYSTEM = "你是技术标准的英中译者。技术标准用语：shall 为“应”，should 为“宜”。保留条件、作用对象、数量及单位。"
 
 
+def model_metadata(model_dir):
+    """Identify a Hub snapshot by its cache path, or a local copy by its contents."""
+    directory = Path(model_dir).resolve(strict=True)
+    weights = sorted(directory.glob("model*.safetensors"))
+    if not weights:
+        raise FileNotFoundError(f"No MLX model weights in {directory}")
+    files = [directory / "config.json", *weights]
+    for name in ("tokenizer.json", "tokenizer_config.json", "tokenizer.model", "vocab.json",
+                 "merges.txt", "special_tokens_map.json", "added_tokens.json", "chat_template.jinja"):
+        if (directory / name).is_file():
+            files.append(directory / name)
+    hashes = {}
+    for path in files:
+        digest = hashlib.sha256()
+        with path.open("rb") as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(chunk)
+        hashes[path.name] = digest.hexdigest()
+
+    repo = directory.parent.parent.name
+    if (directory.parent.name == "snapshots" and repo.startswith("models--")
+            and re.fullmatch(r"[0-9a-f]{40}", directory.name)):
+        model = f"{repo.removeprefix('models--').replace('--', '/')}@{directory.name}"
+    else:
+        fingerprint = hashlib.sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()
+        model = f"local/{directory.name}@sha256:{fingerprint}"
+    return {"model": model, "model_files_sha256": hashes}
+
+
 def lookup(source):
     matches = []
     for term, zh, row in BANK:
@@ -52,6 +82,8 @@ def main():
     mx.set_default_device(mx.gpu)
     mx.random.seed(7)
     model, tokenizer = load(args.model)
+    # MLX-LM 0.28.3 loads both from the same resolved directory, even for a Hub ID.
+    metadata = model_metadata(tokenizer.name_or_path)
     sampler = make_sampler(temp=0.0)
     records = []
     for item in json.loads(args.first_run.read_text()):
@@ -76,7 +108,7 @@ def main():
             assert result["retrieved"]["reply"] == result["given"]["reply"]
         records.append(result)
     assert [r["id"] for r in records] == list(GOLD)
-    args.output.write_text(json.dumps({"model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit@a5339a4",
+    args.output.write_text(json.dumps({**metadata,
         "seed": 7, "max_new_tokens": 84, "decoding": "greedy", "system": SYSTEM,
         "bank": BANK, "records": records}, ensure_ascii=False, indent=2) + "\n")
 

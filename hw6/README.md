@@ -13,7 +13,7 @@
 | 同一批条文：检索术语与直接给定术语 | [检索脚本](p130/terminology.py) · [术语配对](p130/术语检索配对.json) |
 | 新六条：原提示与中文作答提示 | [基线](p130/留出配对基线.json) · [改提示后](p130/中文提示复验.json) |
 
-从仓库根目录运行。需要课程原件 `files/translation_errors.json` 与本地模型；归档实验使用 MLX-LM 0.28.3 及 4 位 Qwen2.5-0.5B-Instruct（a5339a4）。以下把新输出写入临时目录。
+从仓库根目录运行。需要课程原件 `files/translation_errors.json` 与本地模型；原实验说明所列配置为 MLX-LM 0.28.3 及 4 位 Qwen2.5-0.5B-Instruct（a5339a4）。以下把新输出写入临时目录。
 
 ```sh
 out=$(mktemp -d)
@@ -22,6 +22,8 @@ python hw6/p130/terminology.py "$MODEL" "$out/base.json" "$out/terms.json"
 python hw6/p130/run.py "$MODEL" "$out/followup.json" --followup
 python hw6/p130/run.py "$MODEL" "$out/cue.json" --chinese-cue
 ```
+
+术语配对的旧程序将 `a5339a4` 写成固定值，未保存当次权重摘要，因此无法独立核实该次加载的快照。新版程序从实际模型目录读取版本，保存权重、配置及分词文件的 SHA-256。普通本地目录使用文件摘要标识。
 
 <details>
 <summary>逐页笔记（51 份）</summary>
