@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { appendFileSync, existsSync, readFileSync } from "node:fs";
+import { appendFileSync, existsSync, readFileSync, truncateSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 import { answer, call, runLedger } from "./trial.mjs";
 
@@ -67,7 +67,7 @@ async function infer(input) {
   };
 }
 
-async function episode(condition, archive) {
+async function episode(condition, archive, generate) {
   const turns = [];
   let capped = false;
   const trace = await runLedger({
@@ -91,7 +91,7 @@ async function episode(condition, archive) {
         assert.deepEqual(visible, archive.turns[index].input);
         reply = archive.turns[index].reply;
       } else {
-        reply = await infer(visible);
+        reply = await generate(visible);
       }
       turns.push({ input: visible, reply });
       const blocks = reply.content ? answer(reply.content) : [];
@@ -107,27 +107,64 @@ async function episode(condition, archive) {
   return row;
 }
 
-const { values } = parseArgs({ options: {
-  collect: { type: "string" }, limit: { type: "string" },
-} });
-const cases = design();
-const output = values.collect || new URL("./Qwen逐轮记录.jsonl", import.meta.url);
-const rows = existsSync(output)
-  ? readFileSync(output, "utf8").split("\n").filter(Boolean).map(line => JSON.parse(line))
-  : [];
-assert.ok(rows.length <= cases.length);
-for (const [index, row] of rows.entries()) await episode(cases[index], row);
+// A short write can split a UTF-8 character. Find the last line break in bytes.
+function readJournal(file, collecting) {
+  const bytes = existsSync(file) ? readFileSync(file) : Buffer.alloc(0);
+  const end = bytes.lastIndexOf(0x0a) + 1;
+  const decoder = new TextDecoder("utf-8", { fatal: true, ignoreBOM: true });
+  const lines = decoder.decode(bytes.subarray(0, end)).split("\n");
+  const rows = lines.slice(0, -1).map(line => JSON.parse(line));
+  const tail = bytes.subarray(end);
+  if (tail.length) {
+    try {
+      rows.push(JSON.parse(decoder.decode(tail)));
+    } catch (error) {
+      // A collector always starts a record with "{". Never discard a finished line.
+      if (!collecting || tail[0] !== 0x7b) throw error;
+      return { rows, fragment: tail, end };
+    }
+  }
+  return { rows, needsNewline: tail.length > 0 };
+}
 
-if (values.collect) {
-  const limit = values.limit ? Number(values.limit) : cases.length;
-  assert.ok(Number.isInteger(limit) && limit > 0 && limit <= cases.length);
-  for (let index = rows.length; index < limit; index++) {
-    const row = await episode(cases[index]);
+export async function run({ collect, limit }, generate = infer) {
+  const cases = design();
+  const count = limit === undefined ? cases.length : Number(limit);
+  assert.ok(Number.isInteger(count) && count > 0 && count <= cases.length);
+  assert.notEqual(collect, "");
+  const output = collect ?? new URL("./Qwen逐轮记录.jsonl", import.meta.url);
+  const { rows, fragment, end, needsNewline } = readJournal(output, !!collect);
+  assert.ok(rows.length <= cases.length);
+  for (const [index, row] of rows.entries()) {
+    assert.ok(Array.isArray(row?.turns), "Invalid episode at line " + (index + 1));
+    await episode(cases[index], row);
+  }
+  if (!collect) {
+    assert.equal(rows.length, cases.length);
+    console.log("Verified all " + rows.length + " episodes against recorded replies and fresh file writes.");
+    return;
+  }
+
+  // Repair only after every existing episode has passed replay.
+  if (fragment) {
+    const backup = output + ".partial-" + Date.now();
+    writeFileSync(backup, fragment, { flag: "wx", mode: 0o600, flush: true });
+    truncateSync(output, end);
+    console.warn("Saved incomplete last line to", backup);
+  } else if (needsNewline) {
+    appendFileSync(output, "\n", { flush: true });
+  }
+  for (let index = rows.length; index < count; index++) {
+    const row = await episode(cases[index], undefined, generate);
     appendFileSync(output, JSON.stringify(row) + "\n", { encoding: "utf8", flush: true });
     const actions = row.turns.map(t => t.reply.calls.map(c => c.function.name).join("+") || "stop");
     console.log(index + 1, row.ref, row.mode, row.fault, actions.join("/"), row.trace.entries.length);
   }
-} else {
-  assert.equal(rows.length, cases.length);
-  console.log("Verified all " + rows.length + " episodes against recorded replies and fresh file writes.");
+}
+
+if (import.meta.main) {
+  const { values } = parseArgs({ options: {
+    collect: { type: "string" }, limit: { type: "string" },
+  } });
+  await run(values);
 }

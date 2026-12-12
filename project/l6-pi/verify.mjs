@@ -40,6 +40,9 @@ console.log(`Replay: ${pairs} paired scenarios, ${calls} requests per observer, 
 
 const controls = compare("controls.mjs", "对照记录.json");
 console.log("Parameters:", Object.keys(controls.parameters).length, "ledger:", Object.keys(controls.ledger).length);
+const resume = run("resume.test.mjs");
+assert.equal(resume.status, 0, resume.stderr);
+console.log(resume.stdout.trim().split("\n").at(-1));
 const replay = run("decisions.mjs");
 assert.equal(replay.status, 0, replay.stderr);
 console.log(replay.stdout.trim());
