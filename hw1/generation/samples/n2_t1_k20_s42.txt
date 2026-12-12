@@ -1,0 +1,9 @@
+../models/people_daily_2gram.arpa
+top_k=20 temperature=1 seed=42 max_new_tokens=40
+First candidates (model probability, sampling probability):
+， 0.0515009 0.183293
+。 0.0489239 0.174122
+一 0.0435112 0.154858
+“ 0.0231716 0.0824685
+一个 0.0131892 0.0469408
+在阳光明媚的五月，我们学校胜利召开了两国间，他说，这一系列的经济增长点。

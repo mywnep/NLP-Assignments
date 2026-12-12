@@ -1,0 +1,9 @@
+../models/people_daily_3gram.arpa
+top_k=50 temperature=1 seed=19 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.07188 0.141608
+一 0.0539506 0.106286
+全国 0.0507528 0.0999862
+全省 0.0382931 0.0754398
+第一 0.0331708 0.0653486
+在阳光明媚的五月，我们学校胜利召开了第一批贷款。

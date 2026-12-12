@@ -1,0 +1,9 @@
+../models/people_daily_3gram.arpa
+top_k=20 temperature=0.5 seed=19 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.07188 0.317087
+一 0.0539506 0.17863
+全国 0.0507528 0.158082
+全省 0.0382931 0.0899921
+第一 0.0331708 0.0675267
+在阳光明媚的五月，我们学校胜利召开了一批在国际事务中发挥了很大。

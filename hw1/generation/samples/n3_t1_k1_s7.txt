@@ -1,0 +1,5 @@
+../models/people_daily_3gram.arpa
+top_k=1 temperature=1 seed=7 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.07188 1
+在阳光明媚的五月，我们学校胜利召开了“高增长、低通胀”的原则，在全国范围内的“中国的经济发展的新的一项重要内容，是一种，其中包括：

@@ -1,0 +1,9 @@
+../models/people_daily_3gram.arpa
+top_k=5 temperature=1 seed=42 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.07188 0.289783
+一 0.0539506 0.217501
+全国 0.0507528 0.204609
+全省 0.0382931 0.154378
+第一 0.0331708 0.133728
+在阳光明媚的五月，我们学校胜利召开了全省的，也是一种新的经济发展，也是中国共产党，历任山西高平游击战争中，有了新中国成立５０周年，由中央文献研究室、中央书记处书记

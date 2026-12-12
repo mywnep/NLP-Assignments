@@ -1,0 +1,9 @@
+../models/people_daily_3gram.arpa
+top_k=20 temperature=1 seed=7 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.07188 0.167607
+一 0.0539506 0.1258
+全国 0.0507528 0.118343
+全省 0.0382931 0.0892903
+第一 0.0331708 0.0773464
+在阳光明媚的五月，我们学校胜利召开了一条以省新闻出版局、江苏省、南京，还不知道的人，为国家建设的要求，要加快建设步伐，在全社会都应该把这项事业的发展，

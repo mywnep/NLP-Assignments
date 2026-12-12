@@ -1,0 +1,9 @@
+../models/people_daily_5gram.arpa
+top_k=20 temperature=1 seed=19 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.062013 0.146183
+一 0.0554841 0.130792
+第十五 0.0479763 0.113094
+十五大 0.0375217 0.0884498
+第一 0.0339309 0.0799852
+在阳光明媚的五月，我们学校胜利召开了十五大的主题，不能再就业职工人数将会进一步发展，就可以减少由于燃煤火电厂、恒发电厂等领域的投资项目审批建立一个由中央文献出版社出版。

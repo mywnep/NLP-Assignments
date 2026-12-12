@@ -1,0 +1,9 @@
+../models/people_daily_3gram.arpa
+top_k=20 temperature=1.5 seed=42 max_new_tokens=40
+First candidates (model probability, sampling probability):
+“ 0.07188 0.121046
+一 0.0539506 0.0999719
+全国 0.0507528 0.0959814
+全省 0.0382931 0.0795477
+第一 0.0331708 0.0722855
+在阳光明媚的五月，我们学校胜利召开了这次会议期间举行的记者，在这期间，中非关系时，江泽民同志在会上宣读了国务院总理朱自清写过后，他已与４０个国家和社会
