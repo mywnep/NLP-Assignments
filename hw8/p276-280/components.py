@@ -3,9 +3,12 @@
 import json
 import math
 import os
+import platform
 import re
+import sys
 import tempfile
 from collections import Counter
+from importlib import metadata
 from pathlib import Path
 
 os.environ.setdefault("HAYSTACK_TELEMETRY_ENABLED","False")
@@ -15,6 +18,35 @@ from haystack import Pipeline, component
 from qdrant_client import QdrantClient, models
 
 from replay import A1, DOCS, evaluate, replay
+
+COURSE_TARGET = {
+    "source": "L5 P280",
+    "platform": "Windows x64",
+    "python": "3.12.14",
+    "packages": {"docling-slim": "2.148.0", "qdrant-client": "1.20.0", "haystack-ai": "3.4.1"},
+}
+
+
+def runtime_environment():
+    """Match the loaded modules to their installed distributions, including docling-slim."""
+    providers = metadata.packages_distributions()
+    imports, packages = {}, {}
+    for name in ("docx", "docling", "haystack", "qdrant_client"):
+        origin = Path(sys.modules[name].__file__).resolve()
+        owners = []
+        for candidate in providers.get(name, ()):
+            dist = metadata.distribution(candidate)
+            if any(f.name == origin.name and f.locate().resolve() == origin for f in dist.files or ()):
+                owners.append(dist)
+        # Leave unidentified or ambiguous providers unassigned.
+        imports[name] = None
+        if len(owners) == 1:
+            dist = owners[0]
+            imports[name] = dist.name
+            packages[dist.name] = dist.version
+    return {"python": platform.python_version(), "platform": platform.platform(),
+            "distribution_by_import": imports, "packages": packages}
+
 
 TEXTS={
     "S-LW-819":"维修工单。核验事故、设备、故障、保修状态与两项金额。",
@@ -98,17 +130,22 @@ class Search:
 
 @component
 class Assemble:
-    @component.output_types(evidence=dict,dropped=dict)
+    @component.output_types(evidence=dict,dropped=dict,overrides=list)
     def run(self,candidates:list,request:dict):
-        pack,dropped={},{}
+        pack,dropped,overrides={},{},[]
         for c in candidates:
             key,p=c["key"],dict(c["fields"])
             if p["kind"]!="formal":dropped[key]="reference_only"
             elif key==A1 and request.get("drop_a1"):dropped[key]="assembly_drop"
             else:
-                if key=="S-LW-819":p["event"]=request["event"]
+                # Boundary cases change only the evidence copy after retrieval.
+                if key=="S-LW-819" and p["event"] != request["event"]:
+                    overrides.append({"stage":"pack", "document":key, "field":"event",
+                                      "before":p["event"], "after":request["event"],
+                                      "source":"request.event"})
+                    p["event"]=request["event"]
                 pack[key]=p
-        return {"evidence":pack,"dropped":dropped}
+        return {"evidence":pack,"dropped":dropped,"overrides":overrides}
 
 
 @component
@@ -138,11 +175,24 @@ def main():
                         include_outputs_from={"search","pack","review"})
         original=replay(**kw)
         assert {c["key"] for c in result["search"]["candidates"]}==set(original["candidates"])
-        assert set(result["pack"]["evidence"])==set(original["evidence"]) and result["review"]["answer"]==original["answer"]
+        assert all(c["fields"] == docs[c["key"]]["payload"] for c in result["search"]["candidates"])
+        assert result["pack"]["evidence"] == {
+            key: {k: v for k, v in fields.items() if k not in {"rank", "score"}}
+            for key, fields in original["evidence"].items()
+        }
+        assert result["review"]["answer"] == original["answer"]
         runs[name]={"request":req,**result}
-    Path("contract.json").write_text(json.dumps({"scope":"ten reconstructed DOCX files; lexical dot-product rankings computed from parsed text",
-        "packages":{"docling-slim":"2.148.0","qdrant-client":"1.20.0","haystack-ai":"3.4.1"},
-        "query":QUERY,"parsed_documents":docs,"runs":runs},ensure_ascii=False,indent=2)+"\n")
+    for name in ("before_effective", "on_effective"):
+        assert runs[name]["search"] == runs["normal"]["search"]
+        assert len(runs[name]["pack"]["overrides"]) == 1
+    report = {
+        "scope": "ten reconstructed DOCX files; lexical dot-product rankings computed from parsed text",
+        "event_control": "The indexed work order stays unchanged. pack.overrides logs changes to the evidence copy.",
+        "course_target": COURSE_TARGET,
+        "runtime": runtime_environment(),
+        "query": QUERY, "parsed_documents": docs, "runs": runs,
+    }
+    Path("contract.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n", encoding="utf-8")
 
 
 if __name__=="__main__":

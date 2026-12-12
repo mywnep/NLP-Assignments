@@ -18,9 +18,20 @@
 | P134 | [双向配对与版本过滤](p134/retrieval_eval.py) | [条款排名](p134/双语检索.json) |
 | P174 | [整体、片段与扩展阅读](p174/enterprise_read.py) | [译审对照](p174/译审对照.json) |
 | P188 | [NICE 节号检索](p188/guideline_routes.py) | [逐题结果](p188/指南节号检索.json) |
-| P276–281 | [固定排序](p276-280/replay.py) · [组件重建](p276-280/components.py) | [逐站记录](p276-280/逐站记录.json) · [组件结果](p276-280/组件重建记录.json) |
+| P276–281 | [固定排序](p276-280/replay.py) · [组件重建](p276-280/components.py) | [逐站记录](p276-280/逐站记录.json) · [历史记录](p276-280/组件重建记录.json) · [组件复跑](p276-280/组件复跑记录.json) |
 
 从根目录运行 `python3 hw8/p276-280/replay.py` 可用标准库复查八组记录。第一套沿用课件顺序，第二套用十份重建 DOCX、Docling、Qdrant 和 Haystack 实际检索。两套均非 P280 原始 Windows 实验包。
+
+固定排序重放在候选筛选前将工单副本改为请求中的事故日。组件实验的 `before_effective` 与 `on_effective` 仍从同一索引取回 8 月 20 日的工单。组包时才把请求中的 8 月 14 日或 15 日写入正式证据副本。复跑记录中可沿 `search.candidates`、`pack.overrides`、`pack.evidence` 核对改动，检索使用的可知截止日仍为 8 月 24 日。
+
+组件历史记录原样保留，旧脚本将课件 P280 列出的三个包版本直接写入 `packages`，历史运行环境未核实。复跑记录将课件环境 `course_target` 与实测环境 `runtime` 分列。程序核对已导入模块的文件与安装元数据，无法唯一确定发行包时在 `distribution_by_import` 中记为 `null`。复跑的八组候选次序、证据与分项判定均与历史记录一致，点积分数最大绝对差约为 1.11 × 10⁻¹⁶。
+
+在独立的 Python 3.12 环境中可从仓库根执行以下命令，结果写入当前目录的 `contract.json`。这些版本来自本次重建复跑，未锁定间接依赖。
+
+```sh
+python -m pip install "docling-slim[format-docx]==2.148.0" python-docx==1.2.0 qdrant-client==1.20.0 haystack-ai==3.4.1
+python hw8/p276-280/components.py
+```
 
 其余实验在独立工作目录输出 JSON。P95 使用 NumPy；模型实验使用 CUDA。预训练权重放在工作目录下的 `models/<模型名>/`，`source_revision` 填归档记录对应的修订号。P134 还需把课程 `correct_translations.json` 放在工作目录。P101 默认四路，双路使用 `--pilot-two-path`。
 
