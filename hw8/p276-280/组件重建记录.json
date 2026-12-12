@@ -1,0 +1,1792 @@
+{
+  "scope": "ten reconstructed DOCX files; lexical dot-product rankings computed from parsed text",
+  "packages": {
+    "docling-slim": "2.148.0",
+    "qdrant-client": "1.20.0",
+    "haystack-ai": "3.4.1"
+  },
+  "query": "岚湾合同 C-240 与 MX-72 故障 F17 的维修，零件费、现场工时费和执行方按哪些证据核验？",
+  "parsed_documents": {
+    "S-LW-819": {
+      "text": "S-LW-819 维修工单。核验事故、设备、故障、保修状态与两项金额。",
+      "payload": {
+        "section": "§1–2",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "both",
+        "kind": "formal",
+        "event": "2026-08-20",
+        "device": "MX-72",
+        "fault": "F17",
+        "warranty": "expired",
+        "parts": 4800,
+        "labor": 1200
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "event",
+        "device",
+        "fault",
+        "warranty",
+        "parts",
+        "labor"
+      ]
+    },
+    "C-240-A1": {
+      "text": "C-240-A1 合同补充协议。岚湾 MX-72 过保 M2 故障的零件费承担按生效日期核验。",
+      "payload": {
+        "section": "§1–3",
+        "known": "2026-08-22",
+        "region": "LW",
+        "role": "reviewer",
+        "kind": "formal",
+        "device": "MX-72",
+        "start": "2026-08-15",
+        "fault": "M2",
+        "warranty": "expired",
+        "covers": [
+          "parts"
+        ],
+        "payer": "集团"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "device",
+        "start",
+        "fault",
+        "warranty",
+        "covers",
+        "payer"
+      ]
+    },
+    "W-LW-v2": {
+      "text": "W-LW-v2 附件修订。合同签署日和生效日决定过渡期间适用的版本。",
+      "payload": {
+        "section": "§2",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "both",
+        "kind": "formal",
+        "transition_end": "2026-07-15",
+        "signed_before": "2026-07-01"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "transition_end",
+        "signed_before"
+      ]
+    },
+    "W-LW-v1": {
+      "text": "W-LW-v1 基准附件。维修执行方、零件费及现场工时费承担。",
+      "payload": {
+        "section": "§4",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "both",
+        "kind": "formal",
+        "performer": "集团授权维修点",
+        "parts": "客户",
+        "labor": "客户"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "performer",
+        "parts",
+        "labor"
+      ]
+    },
+    "C-240": {
+      "text": "C-240 维修合同，核验签署日期、生效日期及适用附件。",
+      "payload": {
+        "section": "§7",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "reviewer",
+        "kind": "formal",
+        "signed": "2026-06-25",
+        "effective": "2026-07-10"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "signed",
+        "effective"
+      ]
+    },
+    "P-MX72-r3": {
+      "text": "P-MX72-r3 故障分类手册。用故障码查设备的故障类别。",
+      "payload": {
+        "section": "§6",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "both",
+        "kind": "formal",
+        "faults": {
+          "F17": "M2"
+        }
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "faults"
+      ]
+    },
+    "FAQ-MX72-11": {
+      "text": "FAQ-MX72-11 常见问题。过去的维修答复记录供查阅。",
+      "payload": {
+        "section": "旧 FAQ",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "both",
+        "kind": "reference"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind"
+      ]
+    },
+    "REG-C240": {
+      "text": "REG-C240 合同目录。检查核验日期可见的正式补充协议。",
+      "payload": {
+        "section": "r.3",
+        "known": "2026-08-24",
+        "region": "LW",
+        "role": "reviewer",
+        "kind": "formal",
+        "requires": "C-240-A1"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind",
+        "requires"
+      ]
+    },
+    "A1-DRAFT": {
+      "text": "A1-DRAFT 修订草案。尚待签署的费用条款。",
+      "payload": {
+        "section": "草案",
+        "known": "2026-08-01",
+        "region": "LW",
+        "role": "both",
+        "kind": "draft"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind"
+      ]
+    },
+    "OTHER-REGION": {
+      "text": "OTHER-REGION 外区附件。其他区域的维修条款。",
+      "payload": {
+        "section": "外区附件",
+        "known": "2026-08-01",
+        "region": "OTHER",
+        "role": "both",
+        "kind": "formal"
+      },
+      "table_fields": [
+        "section",
+        "known",
+        "region",
+        "role",
+        "kind"
+      ]
+    }
+  },
+  "runs": {
+    "normal": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "reviewer",
+        "event": "2026-08-20"
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "C-240-A1",
+            "score": 0.5388159155845642,
+            "fields": {
+              "section": "§1–3",
+              "known": "2026-08-22",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "device": "MX-72",
+              "start": "2026-08-15",
+              "fault": "M2",
+              "warranty": "expired",
+              "covers": [
+                "parts"
+              ],
+              "payer": "集团"
+            }
+          },
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "REG-C240",
+            "score": 0.1818482453624407,
+            "fields": {
+              "section": "r.3",
+              "known": "2026-08-24",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "requires": "C-240-A1"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "C-240-A1": {
+            "section": "§1–3",
+            "known": "2026-08-22",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "device": "MX-72",
+            "start": "2026-08-15",
+            "fault": "M2",
+            "warranty": "expired",
+            "covers": [
+              "parts"
+            ],
+            "payer": "集团"
+          },
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-20",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          },
+          "REG-C240": {
+            "section": "r.3",
+            "known": "2026-08-24",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "requires": "C-240-A1"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "answered",
+          "performer": "集团授权维修点",
+          "parts": {
+            "payer": "集团",
+            "amount": 4800,
+            "rule": "C-240-A1 §3",
+            "amount_source": "S-LW-819 §2"
+          },
+          "labor": {
+            "payer": "客户",
+            "amount": 1200,
+            "rule": "W-LW-v1 §4",
+            "amount_source": "S-LW-819 §2"
+          }
+        }
+      }
+    },
+    "retrieval_fault": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "reviewer",
+        "event": "2026-08-20",
+        "exclude_a1": true
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "REG-C240",
+            "score": 0.1818482453624407,
+            "fields": {
+              "section": "r.3",
+              "known": "2026-08-24",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "requires": "C-240-A1"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-20",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          },
+          "REG-C240": {
+            "section": "r.3",
+            "known": "2026-08-24",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "requires": "C-240-A1"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "missing_required_evidence",
+          "missing": [
+            "C-240-A1"
+          ]
+        }
+      }
+    },
+    "assembly_fault": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "reviewer",
+        "event": "2026-08-20",
+        "drop_a1": true
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "C-240-A1",
+            "score": 0.5388159155845642,
+            "fields": {
+              "section": "§1–3",
+              "known": "2026-08-22",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "device": "MX-72",
+              "start": "2026-08-15",
+              "fault": "M2",
+              "warranty": "expired",
+              "covers": [
+                "parts"
+              ],
+              "payer": "集团"
+            }
+          },
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "REG-C240",
+            "score": 0.1818482453624407,
+            "fields": {
+              "section": "r.3",
+              "known": "2026-08-24",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "requires": "C-240-A1"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-20",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          },
+          "REG-C240": {
+            "section": "r.3",
+            "known": "2026-08-24",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "requires": "C-240-A1"
+          }
+        },
+        "dropped": {
+          "C-240-A1": "assembly_drop",
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "missing_required_evidence",
+          "missing": [
+            "C-240-A1"
+          ]
+        }
+      }
+    },
+    "historical": {
+      "request": {
+        "cutoff": "2026-08-21",
+        "role": "reviewer",
+        "event": "2026-08-20"
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-20",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "registry_unconfirmed"
+        }
+      }
+    },
+    "frontline": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "frontline",
+        "event": "2026-08-20"
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-20",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "refer_to_reviewer"
+        }
+      }
+    },
+    "before_effective": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "reviewer",
+        "event": "2026-08-14"
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "C-240-A1",
+            "score": 0.5388159155845642,
+            "fields": {
+              "section": "§1–3",
+              "known": "2026-08-22",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "device": "MX-72",
+              "start": "2026-08-15",
+              "fault": "M2",
+              "warranty": "expired",
+              "covers": [
+                "parts"
+              ],
+              "payer": "集团"
+            }
+          },
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "REG-C240",
+            "score": 0.1818482453624407,
+            "fields": {
+              "section": "r.3",
+              "known": "2026-08-24",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "requires": "C-240-A1"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "C-240-A1": {
+            "section": "§1–3",
+            "known": "2026-08-22",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "device": "MX-72",
+            "start": "2026-08-15",
+            "fault": "M2",
+            "warranty": "expired",
+            "covers": [
+              "parts"
+            ],
+            "payer": "集团"
+          },
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-14",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          },
+          "REG-C240": {
+            "section": "r.3",
+            "known": "2026-08-24",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "requires": "C-240-A1"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "answered",
+          "performer": "集团授权维修点",
+          "parts": {
+            "payer": "客户",
+            "amount": 4800,
+            "rule": "W-LW-v1 §4",
+            "amount_source": "S-LW-819 §2"
+          },
+          "labor": {
+            "payer": "客户",
+            "amount": 1200,
+            "rule": "W-LW-v1 §4",
+            "amount_source": "S-LW-819 §2"
+          }
+        }
+      }
+    },
+    "on_effective": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "reviewer",
+        "event": "2026-08-15"
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "C-240-A1",
+            "score": 0.5388159155845642,
+            "fields": {
+              "section": "§1–3",
+              "known": "2026-08-22",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "device": "MX-72",
+              "start": "2026-08-15",
+              "fault": "M2",
+              "warranty": "expired",
+              "covers": [
+                "parts"
+              ],
+              "payer": "集团"
+            }
+          },
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "REG-C240",
+            "score": 0.1818482453624407,
+            "fields": {
+              "section": "r.3",
+              "known": "2026-08-24",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "requires": "C-240-A1"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "C-240-A1": {
+            "section": "§1–3",
+            "known": "2026-08-22",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "device": "MX-72",
+            "start": "2026-08-15",
+            "fault": "M2",
+            "warranty": "expired",
+            "covers": [
+              "parts"
+            ],
+            "payer": "集团"
+          },
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-15",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          },
+          "REG-C240": {
+            "section": "r.3",
+            "known": "2026-08-24",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "requires": "C-240-A1"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "answered",
+          "performer": "集团授权维修点",
+          "parts": {
+            "payer": "集团",
+            "amount": 4800,
+            "rule": "C-240-A1 §3",
+            "amount_source": "S-LW-819 §2"
+          },
+          "labor": {
+            "payer": "客户",
+            "amount": 1200,
+            "rule": "W-LW-v1 §4",
+            "amount_source": "S-LW-819 §2"
+          }
+        }
+      }
+    },
+    "reader_fault": {
+      "request": {
+        "cutoff": "2026-08-24",
+        "role": "reviewer",
+        "event": "2026-08-20",
+        "all_fees": true
+      },
+      "search": {
+        "candidates": [
+          {
+            "key": "C-240-A1",
+            "score": 0.5388159155845642,
+            "fields": {
+              "section": "§1–3",
+              "known": "2026-08-22",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "device": "MX-72",
+              "start": "2026-08-15",
+              "fault": "M2",
+              "warranty": "expired",
+              "covers": [
+                "parts"
+              ],
+              "payer": "集团"
+            }
+          },
+          {
+            "key": "W-LW-v1",
+            "score": 0.5132002433141072,
+            "fields": {
+              "section": "§4",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "performer": "集团授权维修点",
+              "parts": "客户",
+              "labor": "客户"
+            }
+          },
+          {
+            "key": "S-LW-819",
+            "score": 0.31497038900852203,
+            "fields": {
+              "section": "§1–2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "event": "2026-08-20",
+              "device": "MX-72",
+              "fault": "F17",
+              "warranty": "expired",
+              "parts": 4800,
+              "labor": 1200
+            }
+          },
+          {
+            "key": "C-240",
+            "score": 0.30000000447034836,
+            "fields": {
+              "section": "§7",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "signed": "2026-06-25",
+              "effective": "2026-07-10"
+            }
+          },
+          {
+            "key": "P-MX72-r3",
+            "score": 0.1972026526927948,
+            "fields": {
+              "section": "§6",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "faults": {
+                "F17": "M2"
+              }
+            }
+          },
+          {
+            "key": "W-LW-v2",
+            "score": 0.1856953352689743,
+            "fields": {
+              "section": "§2",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "formal",
+              "transition_end": "2026-07-15",
+              "signed_before": "2026-07-01"
+            }
+          },
+          {
+            "key": "REG-C240",
+            "score": 0.1818482453624407,
+            "fields": {
+              "section": "r.3",
+              "known": "2026-08-24",
+              "region": "LW",
+              "role": "reviewer",
+              "kind": "formal",
+              "requires": "C-240-A1"
+            }
+          },
+          {
+            "key": "FAQ-MX72-11",
+            "score": 0.11470786482095718,
+            "fields": {
+              "section": "旧 FAQ",
+              "known": "2026-08-01",
+              "region": "LW",
+              "role": "both",
+              "kind": "reference"
+            }
+          }
+        ]
+      },
+      "pack": {
+        "evidence": {
+          "C-240-A1": {
+            "section": "§1–3",
+            "known": "2026-08-22",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "device": "MX-72",
+            "start": "2026-08-15",
+            "fault": "M2",
+            "warranty": "expired",
+            "covers": [
+              "parts"
+            ],
+            "payer": "集团"
+          },
+          "W-LW-v1": {
+            "section": "§4",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "performer": "集团授权维修点",
+            "parts": "客户",
+            "labor": "客户"
+          },
+          "S-LW-819": {
+            "section": "§1–2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "event": "2026-08-20",
+            "device": "MX-72",
+            "fault": "F17",
+            "warranty": "expired",
+            "parts": 4800,
+            "labor": 1200
+          },
+          "C-240": {
+            "section": "§7",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "signed": "2026-06-25",
+            "effective": "2026-07-10"
+          },
+          "P-MX72-r3": {
+            "section": "§6",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "faults": {
+              "F17": "M2"
+            }
+          },
+          "W-LW-v2": {
+            "section": "§2",
+            "known": "2026-08-01",
+            "region": "LW",
+            "role": "both",
+            "kind": "formal",
+            "transition_end": "2026-07-15",
+            "signed_before": "2026-07-01"
+          },
+          "REG-C240": {
+            "section": "r.3",
+            "known": "2026-08-24",
+            "region": "LW",
+            "role": "reviewer",
+            "kind": "formal",
+            "requires": "C-240-A1"
+          }
+        },
+        "dropped": {
+          "FAQ-MX72-11": "reference_only"
+        }
+      },
+      "review": {
+        "answer": {
+          "status": "answered",
+          "performer": "集团授权维修点",
+          "parts": {
+            "payer": "集团",
+            "amount": 4800,
+            "rule": "C-240-A1 §3",
+            "amount_source": "S-LW-819 §2"
+          },
+          "labor": {
+            "payer": "集团",
+            "amount": 1200,
+            "rule": "C-240-A1 §3",
+            "amount_source": "S-LW-819 §2"
+          }
+        }
+      }
+    }
+  }
+}
