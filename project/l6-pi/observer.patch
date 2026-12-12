@@ -1,0 +1,14 @@
+--- a/observer.mjs
++++ b/observer.mjs
+@@ -1,7 +1,9 @@
+ export function observeOutcomes(records) {
+   return {
+-    afterToolCall({ toolCall, isError }) {
+-      records.set(toolCall.id, { tool: toolCall.name, error: isError });
++    onEvent(event) {
++      if (event.type === "tool_execution_end") {
++        records.set(event.toolCallId, { tool: event.toolName, error: event.isError });
++      }
+     },
+   };
+ }

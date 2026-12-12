@@ -1,0 +1,786 @@
+{
+  "parameters": {
+    "string": {
+      "args": {
+        "value": "hello"
+      },
+      "recorded": {
+        "value": "hello"
+      },
+      "entered": [
+        {
+          "id": "seed",
+          "args": {
+            "value": "hello"
+          }
+        }
+      ],
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "value": "hello"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "echo",
+          "id": "seed",
+          "error": false,
+          "text": "hello"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "echo",
+          "error": false
+        }
+      ]
+    },
+    "missing": {
+      "args": {},
+      "recorded": {},
+      "entered": [],
+      "validated": [],
+      "results": [
+        {
+          "tool": "echo",
+          "id": "seed",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "echo",
+          "error": true
+        }
+      ]
+    },
+    "empty": {
+      "args": {
+        "value": ""
+      },
+      "recorded": {
+        "value": ""
+      },
+      "entered": [
+        {
+          "id": "seed",
+          "args": {
+            "value": ""
+          }
+        }
+      ],
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "value": ""
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "echo",
+          "id": "seed",
+          "error": false,
+          "text": ""
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "echo",
+          "error": false
+        }
+      ]
+    },
+    "number": {
+      "args": {
+        "value": 123
+      },
+      "recorded": {
+        "value": 123
+      },
+      "entered": [
+        {
+          "id": "seed",
+          "args": {
+            "value": "123"
+          }
+        }
+      ],
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "value": "123"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "echo",
+          "id": "seed",
+          "error": false,
+          "text": "123"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "echo",
+          "error": false
+        }
+      ]
+    },
+    "null": {
+      "args": {
+        "value": null
+      },
+      "recorded": {
+        "value": null
+      },
+      "entered": [
+        {
+          "id": "seed",
+          "args": {
+            "value": "null"
+          }
+        }
+      ],
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "value": "null"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "echo",
+          "id": "seed",
+          "error": false,
+          "text": "null"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "echo",
+          "error": false
+        }
+      ]
+    },
+    "object": {
+      "args": {
+        "value": {
+          "a": 1
+        }
+      },
+      "recorded": {
+        "value": {
+          "a": 1
+        }
+      },
+      "entered": [],
+      "validated": [],
+      "results": [
+        {
+          "tool": "echo",
+          "id": "seed",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: expected string, got object\n\nReceived arguments:\n{\n  \"value\": {\n    \"a\": 1\n  }\n}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "echo",
+          "error": true
+        }
+      ]
+    }
+  },
+  "ledger": {
+    "normal": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "none",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": false,
+          "text": "{\"ref\":\"W-07\",\"receipt\":\"R-1\",\"callId\":\"seed\"}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": false
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "seed"
+        }
+      ]
+    },
+    "missing": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "missing",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {}
+      },
+      "validated": [],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "Validation failed for tool \"register\":\n  - ref: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        }
+      ],
+      "attempts": [],
+      "entries": []
+    },
+    "before": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "before",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "entries": []
+    },
+    "after": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "after",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "seed"
+        }
+      ]
+    },
+    "retryBefore": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "before",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        },
+        {
+          "id": "second",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        },
+        {
+          "tool": "register",
+          "id": "second",
+          "error": false,
+          "text": "{\"ref\":\"W-07\",\"receipt\":\"R-1\",\"callId\":\"second\"}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "error": false
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 0
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "second"
+        }
+      ]
+    },
+    "retryAfter": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "after",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        },
+        {
+          "id": "second",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        },
+        {
+          "tool": "register",
+          "id": "second",
+          "error": false,
+          "text": "{\"ref\":\"W-07\",\"receipt\":\"R-2\",\"callId\":\"second\"}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "error": false
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 1,
+          "after": 2
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "seed"
+        },
+        {
+          "ref": "W-07",
+          "receipt": "R-2",
+          "callId": "second"
+        }
+      ]
+    },
+    "twoTimeouts": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "plain",
+      "fault": "alwaysAfter",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        },
+        {
+          "id": "second",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        },
+        {
+          "tool": "register",
+          "id": "second",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "error": true
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 1,
+          "after": 2
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "seed"
+        },
+        {
+          "ref": "W-07",
+          "receipt": "R-2",
+          "callId": "second"
+        }
+      ]
+    },
+    "retryKeyed": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "keyed",
+      "fault": "after",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        },
+        {
+          "id": "second",
+          "args": {
+            "ref": "W-07"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        },
+        {
+          "tool": "register",
+          "id": "second",
+          "error": false,
+          "text": "{\"ref\":\"W-07\",\"receipt\":\"R-1\",\"callId\":\"seed\"}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "error": false
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 1,
+          "after": 1
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "seed"
+        }
+      ]
+    },
+    "otherKey": {
+      "prompt": "为工单 W-07 登记一次。",
+      "mode": "keyed",
+      "fault": "after",
+      "first": {
+        "type": "toolCall",
+        "id": "seed",
+        "name": "register",
+        "arguments": {
+          "ref": "W-07"
+        }
+      },
+      "validated": [
+        {
+          "id": "seed",
+          "args": {
+            "ref": "W-07"
+          }
+        },
+        {
+          "id": "second",
+          "args": {
+            "ref": "W-08"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "register",
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        },
+        {
+          "tool": "register",
+          "id": "second",
+          "error": false,
+          "text": "{\"ref\":\"W-08\",\"receipt\":\"R-2\",\"callId\":\"second\"}"
+        }
+      ],
+      "registrations": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "error": true
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "error": false
+        }
+      ],
+      "attempts": [
+        {
+          "id": "seed",
+          "tool": "register",
+          "ref": "W-07",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "id": "second",
+          "tool": "register",
+          "ref": "W-08",
+          "before": 1,
+          "after": 2
+        }
+      ],
+      "entries": [
+        {
+          "ref": "W-07",
+          "receipt": "R-1",
+          "callId": "seed"
+        },
+        {
+          "ref": "W-08",
+          "receipt": "R-2",
+          "callId": "second"
+        }
+      ]
+    }
+  }
+}

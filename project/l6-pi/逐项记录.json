@@ -1,0 +1,1586 @@
+{
+  "valid": {
+    "before": {
+      "inputs": [
+        {
+          "value": "amber"
+        }
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": "amber"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": "amber"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": "amber"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    },
+    "after": {
+      "inputs": [
+        {
+          "value": "amber"
+        }
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": "amber"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": "amber"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": "amber"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    }
+  },
+  "missing": {
+    "before": {
+      "inputs": [
+        {}
+      ],
+      "executed": [],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ]
+      ],
+      "registrations": [],
+      "observed": {}
+    },
+    "after": {
+      "inputs": [
+        {}
+      ],
+      "executed": [],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": true
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": true
+        }
+      }
+    }
+  },
+  "emptyString": {
+    "before": {
+      "inputs": [
+        {
+          "value": ""
+        }
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": ""
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    },
+    "after": {
+      "inputs": [
+        {
+          "value": ""
+        }
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": ""
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    }
+  },
+  "mixed": {
+    "before": {
+      "inputs": [
+        {},
+        {
+          "value": "amber"
+        }
+      ],
+      "executed": [
+        "request-2"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-2"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-2",
+          "error": false,
+          "text": "amber"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "id": "request-2",
+          "error": false,
+          "text": "amber"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          },
+          {
+            "id": "request-2",
+            "error": false,
+            "text": "amber"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-2",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-2": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    },
+    "after": {
+      "inputs": [
+        {},
+        {
+          "value": "amber"
+        }
+      ],
+      "executed": [
+        "request-2"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-2"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-2",
+          "error": false,
+          "text": "amber"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "id": "request-2",
+          "error": false,
+          "text": "amber"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          },
+          {
+            "id": "request-2",
+            "error": false,
+            "text": "amber"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": true
+        },
+        {
+          "id": "request-2",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": true
+        },
+        "request-2": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    }
+  },
+  "executionError": {
+    "before": {
+      "inputs": [
+        {
+          "value": "amber"
+        }
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": true,
+          "text": "fixture: echo failed during execution"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": true,
+          "text": "fixture: echo failed during execution"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": true,
+            "text": "fixture: echo failed during execution"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": true
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": true
+        }
+      }
+    },
+    "after": {
+      "inputs": [
+        {
+          "value": "amber"
+        }
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": true,
+          "text": "fixture: echo failed during execution"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": true,
+          "text": "fixture: echo failed during execution"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": true,
+            "text": "fixture: echo failed during execution"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": true
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": true
+        }
+      }
+    }
+  },
+  "reversedEmpty": {
+    "before": {
+      "inputs": [
+        {
+          "value": ""
+        },
+        {}
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-2"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": ""
+          },
+          {
+            "id": "request-2",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    },
+    "after": {
+      "inputs": [
+        {
+          "value": ""
+        },
+        {}
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-2"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": ""
+          },
+          {
+            "id": "request-2",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-2",
+          "tool": "echo",
+          "error": true
+        },
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-2": {
+          "tool": "echo",
+          "error": true
+        },
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    }
+  },
+  "reversedSequential": {
+    "before": {
+      "inputs": [
+        {
+          "value": ""
+        },
+        {}
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-2"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": ""
+          },
+          {
+            "id": "request-2",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        }
+      }
+    },
+    "after": {
+      "inputs": [
+        {
+          "value": ""
+        },
+        {}
+      ],
+      "executed": [
+        "request-1"
+      ],
+      "events": [
+        {
+          "type": "agent_start"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-1"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "tool_execution_start",
+          "id": "request-2"
+        },
+        {
+          "type": "tool_execution_end",
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "turn_start"
+        },
+        {
+          "type": "message_start"
+        },
+        {
+          "type": "message_end"
+        },
+        {
+          "type": "turn_end"
+        },
+        {
+          "type": "agent_end"
+        }
+      ],
+      "history": [
+        {
+          "id": "request-1",
+          "error": false,
+          "text": ""
+        },
+        {
+          "id": "request-2",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "modelInputs": [
+        [],
+        [
+          {
+            "id": "request-1",
+            "error": false,
+            "text": ""
+          },
+          {
+            "id": "request-2",
+            "error": true,
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ]
+      ],
+      "registrations": [
+        {
+          "id": "request-1",
+          "tool": "echo",
+          "error": false
+        },
+        {
+          "id": "request-2",
+          "tool": "echo",
+          "error": true
+        }
+      ],
+      "observed": {
+        "request-1": {
+          "tool": "echo",
+          "error": false
+        },
+        "request-2": {
+          "tool": "echo",
+          "error": true
+        }
+      }
+    }
+  }
+}

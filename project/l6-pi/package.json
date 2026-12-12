@@ -1,0 +1,14 @@
+{
+  "name": "p188-tool-outcome-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node fixture.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "1.6.0",
+    "@earendil-works/pi-ai": "1.6.0",
+    "@earendil-works/pi-schema": "1.6.0"
+  }
+}

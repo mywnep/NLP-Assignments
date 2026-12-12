@@ -1,0 +1,132 @@
+{
+  "title": "工具调用失败之后——Pi 的执行语义与 Qwen4 的重试决策",
+  "submission": {
+    "course_pages": "L6 P178–194",
+    "main_experiment": "P188",
+    "contributors": 1,
+    "report": "回答.md",
+    "reproduce": "README.md"
+  },
+  "runtime": {
+    "node": "22.19.0",
+    "npm": "10.9.3",
+    "pi_packages": {
+      "@earendil-works/pi-agent-core": "1.6.0",
+      "@earendil-works/pi-ai": "1.6.0",
+      "@earendil-works/pi-schema": "1.6.0"
+    },
+    "upstream_tests_vitest": "4.1.12",
+    "upstream_tests_vite": "8.4.2",
+    "session_check_cross_spawn": "7.0.6",
+    "strata": "0.2.29",
+    "model": "qwen4-35b-a3b-ud-q4_k_xl",
+    "quantization": "UD-Q4_K_XL"
+  },
+  "sources": {
+    "pi": {
+      "repository": "https://github.com/earendil-works/pi",
+      "tag": "v1.6.0",
+      "commit": "faac585884ae2c013a6b1400f3e9e77f10b34bac",
+      "scope": "executed",
+      "sha256": {
+        "packages/agent/src/agent-loop.ts": "a2c7dc92644bae8655a263e1f5b6ecca6a0d3057002f978e709ed27ec8dd5a92",
+        "packages/agent/test/agent-loop.test.ts": "eb766af0aac26afb16956811a235ec6d83a73f1948c5cdb14fb004522478dc86",
+        "packages/coding-agent/src/core/session-manager.ts": "4c95253a50b3a7f3dd3d4320c5e535c9556e88140d81a426089c455c2ca2ed93",
+        "packages/ai/src/utils/validation.ts": "78675918c09c649aba19b6d268cc07aacb25629351ae2950d18d5b3d282867ad"
+      }
+    },
+    "openclaw": {
+      "repository": "https://github.com/openclaw/openclaw",
+      "tag": "v2026.11.7",
+      "commit": "e31bbf056de321127988ec5c1a36ff1b59297de0",
+      "scope": "static",
+      "path": "src/cron/service/run-recovery.ts"
+    },
+    "deepseek_harness": {
+      "repository": "https://github.com/deepseek-ai/deepseek-harness",
+      "tag": "dsh-v0.2.3-alpha.2",
+      "commit": "4b399c39a6d1479cd84ca591b4d7c88e24d38a96",
+      "scope": "static",
+      "path": "packages/core/session/src/repair.ts"
+    },
+    "claude_code": {
+      "historical_cli_version": "2.1.88",
+      "analysis": "https://arxiv.org/abs/2604.14228v3",
+      "public_hook_reference": "https://code.claude.com/docs/en/hooks#posttoolusefailure",
+      "scope": "published sources"
+    }
+  },
+  "collection": {
+    "interface": "Chat Completions",
+    "first_call": "preset register via Pi",
+    "following_turns": "Qwen4-35B-A3B via Strata",
+    "temperature": 0,
+    "tool_choice": "auto",
+    "max_tokens": 1024,
+    "turn_limit": 4,
+    "tasks": 12,
+    "main_episodes": 132,
+    "snapshot_episodes": 24,
+    "episodes": 156,
+    "responses": 330,
+    "tools": [
+      "register",
+      "lookup"
+    ],
+    "tool_execution": "sequential",
+    "storage": "one isolated JSONL file per episode"
+  },
+  "replay": {
+    "entry": "npm run verify",
+    "model_stream": "fixed controls and archived model responses",
+    "offline_model_api_calls": 0,
+    "tools": [
+      "echo",
+      "register",
+      "lookup"
+    ],
+    "cases": [
+      "valid",
+      "missing",
+      "emptyString",
+      "mixed",
+      "executionError",
+      "reversedEmpty",
+      "reversedSequential"
+    ],
+    "parameter_controls": 6,
+    "ledger_controls": 9,
+    "outputs": {
+      "loop": "逐项记录.json",
+      "session": "会话回读.json",
+      "upstream": "上游测试.json",
+      "test_log": "复验记录.md",
+      "controls": "对照记录.json",
+      "collection": "Qwen逐轮记录.jsonl",
+      "summary": "决策汇总.json"
+    }
+  },
+  "sha256": {
+    "回答.md": "41d8646ebfd21687d29f4500ccec75e5245b369e6b8a5d906fe0e8f3c97253b5",
+    "README.md": "50c0a23a5f923c3b4e7ffa1c1e564f6b0f69205d03833e106e7904dad5788595",
+    "package.json": "5b8ff7184321c1ba0a1db1f7ca58570d4aa9dedad7e51f890afd0d8113151bf9",
+    "package-lock.json": "7a5ced6f4f0a6b3f5d8b6c94ce8b0de0edc33ae9c4efeb031fc525e946c988d7",
+    "fixture.mjs": "14c99bfafc0424355914f19ffc1bfa1a848348dfe62137e21f4f8c418d94043a",
+    "observer.mjs": "37d60f93fb5f427720a95a418b302a9e8a46a23883278083dcfaae2aae0708e2",
+    "observer.patch": "5afc335aa6cfb38ad762f2058868e99b5a8c56dff6fb5bc19fa5068a0d7c60fe",
+    "pi-stream.mjs": "ed4230a32025a1ed57b027bdae8c95e734a5fb50ef644e7162367022a64502d3",
+    "trial.mjs": "94e55c296866c2621d4f64a54aa3a2ceac297975d59c6432e24191a15f5952ed",
+    "controls.mjs": "baeea3e296268b2c93d258b70fa9b59ebe9c9146842595f43747fe738fe5be68",
+    "decisions.mjs": "7622082d89bf9521cf4518d4f5bbaaff40f3d25a901ab7f630b8eb7ab2d42551",
+    "score.mjs": "dfad744b51c0406ddc4c18ec34260c440dae7c32a898262e1823916d3b413c84",
+    "verify.mjs": "923ba11de78dcbe6ae562bb825b6ca18702a14ab666c87d0e7079ed017181bf7",
+    "session-replay.mjs": "5b0ecaffe70784e0f80e3292d29c2b3b8148678249e1a70423b39f267e560b67",
+    "逐项记录.json": "366cc65ca55a6bf762a5cd873a45af5547804cd02937595904eac85ce62f327e",
+    "上游测试.json": "1cb1428139e51323eb256cf10e1d3637e2b449825411b6f9d9b8ca48600df7b1",
+    "会话回读.json": "18216811ed81c419d39dcdb74ded24ddcf4513de6d56350a748ba9aad891963c",
+    "对照记录.json": "06175c4f3b0dadf9d41ec4a2b334f51ac831f3b24b8bde0a0bac38ab088c820a",
+    "Qwen逐轮记录.jsonl": "2181763dfe2f6c52f4f237551c7e60b24dfec99831a02a3e1773cb104b8ce8dc",
+    "决策汇总.json": "8124b5371d4a74b44a83baf0e3ad06b1e6b1b2af4d70441e4375e91110539ff6",
+    "复验记录.md": "4d79b5ac9691b03584a706d2151d45fc9ee474409b458f55bccf0f6f492cfa21"
+  }
+}

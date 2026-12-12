@@ -1,0 +1,64 @@
+{
+  "echo": {
+    "jsonlLines": 6,
+    "messageEntries": 5,
+    "initialBranchOnReopen": "missing",
+    "branches": {
+      "valid": {
+        "roles": [
+          "user",
+          "assistant",
+          "toolResult"
+        ],
+        "result": {
+          "id": "request-1",
+          "error": false,
+          "text": "amber"
+        }
+      },
+      "missing": {
+        "roles": [
+          "user",
+          "assistant",
+          "toolResult"
+        ],
+        "result": {
+          "id": "request-1",
+          "error": true,
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      }
+    }
+  },
+  "register": {
+    "jsonlLines": 6,
+    "messageEntries": 5,
+    "initialBranchOnReopen": "after",
+    "branches": {
+      "before": {
+        "roles": [
+          "user",
+          "assistant",
+          "toolResult"
+        ],
+        "result": {
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        }
+      },
+      "after": {
+        "roles": [
+          "user",
+          "assistant",
+          "toolResult"
+        ],
+        "result": {
+          "id": "seed",
+          "error": true,
+          "text": "请求超时，未收到登记回执。"
+        }
+      }
+    }
+  }
+}

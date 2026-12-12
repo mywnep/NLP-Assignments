@@ -1,0 +1,170 @@
+{
+  "fixed_commit": "faac585884ae2c013a6b1400f3e9e77f10b34bac",
+  "node": "22.19.0",
+  "vitest": "4.1.12",
+  "file": "packages/agent/test/agent-loop.test.ts",
+  "passed": 40,
+  "failed": 0,
+  "cases": [
+    [
+      "default stream function compatibility uses the configured default when a legacy caller omits streamFn",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should emit events with AgentMessage types",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should build provider context exclusively from transcript messages",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should handle custom message types via convertToLlm",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should apply transformContext before convertToLlm",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should handle tool calls and results",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage records how long execute() took on the tool result, excluding hooks",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should not execute tool calls from a length-truncated assistant message",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should execute mutated beforeToolCall args without revalidation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should prepare tool arguments for validation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should emit tool_execution_end in completion order but persist tool results in source order",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should inject queued messages after all tool calls complete",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should force sequential execution when a tool has executionMode=sequential even with default parallel config",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage answers every tool call of a sequential batch aborted mid-batch",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage answers every tool call of a parallel batch aborted while calls are prepared",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should force sequential execution when one of multiple tools has executionMode=sequential",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should allow parallel execution when all tools have executionMode=parallel",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage runs finishTurn after tool-result messages and before turn_end",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage runs finishTurn for a error assistant before turn_end without changing the hard exit",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage runs finishTurn for a aborted assistant before turn_end without changing the hard exit",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage action:end skips queue polling and next-turn preparation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage makes exactly one context-only request when no natural request satisfies continuation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage lets a natural tool-result request satisfy continuation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage lets a natural steering request satisfy continuation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage lets a natural follow-up request satisfy continuation",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage prepares the initial request after pending messages and can replace request state",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage does not poll steering after prepareRequest",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should use prepareNextTurn snapshot before continuing",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage picks up steering queued during prepareNextTurn before the next request",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage action:end receives finalized turn context and stops before queue polling",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should stop after a tool batch when every tool result sets terminate=true",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should stop after a blocked tool call when beforeToolCall sets terminate=true",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should continue after a mixed batch with one terminating blocked call",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should continue after parallel tool calls when not all tool results terminate",
+      "passed"
+    ],
+    [
+      "agentLoop with AgentMessage should allow afterToolCall to mark a tool batch as terminating",
+      "passed"
+    ],
+    [
+      "agentLoopContinue with AgentMessage should throw when context has no messages",
+      "passed"
+    ],
+    [
+      "agentLoopContinue with AgentMessage should continue from existing context without emitting user message events",
+      "passed"
+    ],
+    [
+      "agentLoopContinue with AgentMessage should allow custom message types as last message (caller responsibility)",
+      "passed"
+    ],
+    [
+      "runToolCall validates, runs the hooks, and reports failures as error outcomes",
+      "passed"
+    ],
+    [
+      "runToolCall lets afterToolCall replace structured content and drops it when only content is replaced",
+      "passed"
+    ]
+  ]
+}
