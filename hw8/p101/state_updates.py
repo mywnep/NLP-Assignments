@@ -44,7 +44,8 @@ def install_reference(layout, ablate=False):
     # Use the upstream differentiable PyTorch recurrence; only evaluate the pinned function.
     path = Path("mamba_reference_test.py")
     source = path.read_bytes() if path.exists() else urllib.request.urlopen(REF_URL,timeout=30).read()
-    assert hashlib.sha256(source).hexdigest() == REF_SHA
+    if hashlib.sha256(source).hexdigest() != REF_SHA:
+        raise ValueError("Mamba-3 reference SHA-256 mismatch")
     func = next(f for f in ast.parse(source).body if isinstance(f,ast.FunctionDef) and f.name=="mamba3_MIMO_step_ref")
     import typing
     ns = dict(torch=torch,math=math,F=F,repeat=repeat,rearrange=rearrange,Optional=typing.Optional,Tuple=typing.Tuple)
