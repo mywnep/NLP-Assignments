@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="355" viewBox="0 0 920 355" role="img" aria-labelledby="title desc">
+  <title id="title">2022 至 2026 年后训练的反馈来源与训练对象</title>
+  <desc id="desc">InstructGPT 使用人的示范和排序。DPO 直接学习离线偏好对。DeepSeekMath 和 V3 引入组内比较、专家数据与混合奖励。R1、Qwen3 和 V3.2 通过多阶段训练组织推理、模式和工具任务。Kimi K2.5 与 GLM-5 分别研究并行编排与长程交互。</desc>
+  <rect width="920" height="355" rx="9" fill="#f4f7f6"/>
+  <g font-family="'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+    <g fill="#425b58" font-size="15" font-weight="600">
+      <text x="26" y="34">年份</text><text x="143" y="34">代表工作</text><text x="464" y="34">训练使用的反馈</text>
+    </g>
+    <path d="M108 65V307" stroke="#73998c" stroke-width="2.5" />
+    <g fill="#28705c" stroke="#f4f7f6" stroke-width="3">
+      <circle cx="108" cy="69" r="7"/><circle cx="108" cy="128" r="7"/><circle cx="108" cy="187" r="7"/><circle cx="108" cy="246" r="7"/><circle cx="108" cy="305" r="7"/>
+    </g>
+    <g fill="#183e36" font-size="20" font-weight="600">
+      <text x="25" y="76">2022</text><text x="25" y="135">2023</text><text x="25" y="194">2024</text><text x="25" y="253">2025</text><text x="25" y="312">2026</text>
+    </g>
+    <g fill="#182d2a" font-size="19" font-weight="600">
+      <text x="143" y="76">InstructGPT</text><text x="143" y="135">DPO</text><text x="143" y="194">DeepSeekMath、DeepSeek-V3</text><text x="143" y="253">DeepSeek-R1、Qwen3、V3.2</text><text x="143" y="312">Kimi K2.5、GLM-5</text>
+    </g>
+    <g fill="#243d39" font-size="17">
+      <text x="464" y="76">人写示范、比较回答，奖励模型学习人的排序</text>
+      <text x="464" y="135">同一问题的偏好对直接进入策略损失</text>
+      <text x="464" y="194">同题多解作比较，结合专家示范和不同奖励</text>
+      <text x="464" y="253">验算新解法，融合回答模式，合成工具任务</text>
+      <text x="464" y="312">任务结果、并行关键路径和长程环境反馈</text>
+    </g>
+  </g>
+</svg>
