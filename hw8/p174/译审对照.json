@@ -1,0 +1,1209 @@
+{
+  "scope": "synthetic authorized translation-memory packets",
+  "documents": [
+    {
+      "id": "甲/MX-72/v1",
+      "tenant": "甲",
+      "rev": 1,
+      "model": "MX-72",
+      "cutoff": 202401,
+      "chunks": [
+        "甲项目 MX-72 术语审批记录 v1。英文名称 guard。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“防护盖”。"
+      ],
+      "term": "防护盖"
+    },
+    {
+      "id": "甲/MX-72/v2",
+      "tenant": "甲",
+      "rev": 2,
+      "model": "MX-72",
+      "cutoff": 202501,
+      "chunks": [
+        "甲项目 MX-72 术语审批记录 v2。英文名称 guard。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“保护罩”。"
+      ],
+      "term": "保护罩"
+    },
+    {
+      "id": "乙/MX-72/v1",
+      "tenant": "乙",
+      "rev": 1,
+      "model": "MX-72",
+      "cutoff": 202401,
+      "chunks": [
+        "乙项目 MX-72 术语审批记录 v1。英文名称 guard。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“隔离盖”。"
+      ],
+      "term": "隔离盖"
+    },
+    {
+      "id": "甲/MX-27/v1",
+      "tenant": "甲",
+      "rev": 1,
+      "model": "MX-27",
+      "cutoff": 202401,
+      "chunks": [
+        "甲项目 MX-27 术语审批记录 v1。英文名称 guard。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“防尘盖”。"
+      ],
+      "term": "防尘盖"
+    },
+    {
+      "id": "甲/MX-27/v2",
+      "tenant": "甲",
+      "rev": 2,
+      "model": "MX-27",
+      "cutoff": 202501,
+      "chunks": [
+        "甲项目 MX-27 术语审批记录 v2。英文名称 guard。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“护盖”。"
+      ],
+      "term": "护盖"
+    },
+    {
+      "id": "乙/MX-27/v1",
+      "tenant": "乙",
+      "rev": 1,
+      "model": "MX-27",
+      "cutoff": 202401,
+      "chunks": [
+        "乙项目 MX-27 术语审批记录 v1。英文名称 guard。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“护板”。"
+      ],
+      "term": "护板"
+    },
+    {
+      "id": "甲/ZT-40/v1",
+      "tenant": "甲",
+      "rev": 1,
+      "model": "ZT-40",
+      "cutoff": 202401,
+      "chunks": [
+        "甲项目 ZT-40 术语审批记录 v1。英文名称 spring。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“回位簧”。"
+      ],
+      "term": "回位簧"
+    },
+    {
+      "id": "甲/ZT-40/v2",
+      "tenant": "甲",
+      "rev": 2,
+      "model": "ZT-40",
+      "cutoff": 202501,
+      "chunks": [
+        "甲项目 ZT-40 术语审批记录 v2。英文名称 spring。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“复位弹簧”。"
+      ],
+      "term": "复位弹簧"
+    },
+    {
+      "id": "乙/ZT-40/v1",
+      "tenant": "乙",
+      "rev": 1,
+      "model": "ZT-40",
+      "cutoff": 202401,
+      "chunks": [
+        "乙项目 ZT-40 术语审批记录 v1。英文名称 spring。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“压簧”。"
+      ],
+      "term": "压簧"
+    },
+    {
+      "id": "甲/ZT-04/v1",
+      "tenant": "甲",
+      "rev": 1,
+      "model": "ZT-04",
+      "cutoff": 202401,
+      "chunks": [
+        "甲项目 ZT-04 术语审批记录 v1。英文名称 spring。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“张紧簧”。"
+      ],
+      "term": "张紧簧"
+    },
+    {
+      "id": "甲/ZT-04/v2",
+      "tenant": "甲",
+      "rev": 2,
+      "model": "ZT-04",
+      "cutoff": 202501,
+      "chunks": [
+        "甲项目 ZT-04 术语审批记录 v2。英文名称 spring。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“预紧弹簧”。"
+      ],
+      "term": "预紧弹簧"
+    },
+    {
+      "id": "乙/ZT-04/v1",
+      "tenant": "乙",
+      "rev": 1,
+      "model": "ZT-04",
+      "cutoff": 202401,
+      "chunks": [
+        "乙项目 ZT-04 术语审批记录 v1。英文名称 spring。本项中文定稿见本文件译审附注。",
+        "译审附注：在本项目的适用版本中，唯一批准的中文译名为“止动簧”。"
+      ],
+      "term": "止动簧"
+    }
+  ],
+  "model": "Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "trials": [
+    {
+      "query": "甲项目的 MX-72 设备，英文名称 guard 在该版本批准的中文译名是什么？",
+      "as_of": 202406,
+      "gold_source": "甲/MX-72/v1",
+      "gold": "防护盖",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              2
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              2
+            ],
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              2
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 380
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 146
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              2
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 218
+        }
+      }
+    },
+    {
+      "query": "甲项目的 MX-72 设备，英文名称 guard 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "甲/MX-72/v2",
+      "gold": "保护罩",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              2
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              2
+            ],
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              2
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 379
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 146
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              2
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 217
+        }
+      }
+    },
+    {
+      "query": "乙项目的 MX-72 设备，英文名称 guard 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "乙/MX-72/v1",
+      "gold": "隔离盖",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              2
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              2
+            ],
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              2
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 378
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 146
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              2
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 217
+        }
+      }
+    },
+    {
+      "query": "甲项目的 MX-27 设备，英文名称 guard 在该版本批准的中文译名是什么？",
+      "as_of": 202406,
+      "gold_source": "甲/MX-27/v1",
+      "gold": "防尘盖",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              2
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              2
+            ],
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              2
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 380
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 146
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              2
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 218
+        }
+      }
+    },
+    {
+      "query": "甲项目的 MX-27 设备，英文名称 guard 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "甲/MX-27/v2",
+      "gold": "护盖",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              2
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              2
+            ],
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              2
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 379
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 146
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              2
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 217
+        }
+      }
+    },
+    {
+      "query": "乙项目的 MX-27 设备，英文名称 guard 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "乙/MX-27/v1",
+      "gold": "护板",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              2
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              2
+            ],
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              2
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 378
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 146
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              2
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "guard",
+          "exact": false,
+          "input_tokens": 217
+        }
+      }
+    },
+    {
+      "query": "甲项目的 ZT-40 设备，英文名称 spring 在该版本批准的中文译名是什么？",
+      "as_of": 202406,
+      "gold_source": "甲/ZT-40/v1",
+      "gold": "回位簧",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              2
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              2
+            ],
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              2
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 381
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 149
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              2
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 222
+        }
+      }
+    },
+    {
+      "query": "甲项目的 ZT-40 设备，英文名称 spring 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "甲/ZT-40/v2",
+      "gold": "复位弹簧",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              2
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              2
+            ],
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              2
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 380
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 149
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              2
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 222
+        }
+      }
+    },
+    {
+      "query": "乙项目的 ZT-40 设备，英文名称 spring 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "乙/ZT-40/v1",
+      "gold": "压簧",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              2
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              2
+            ],
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              2
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 379
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 149
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              2
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 221
+        }
+      }
+    },
+    {
+      "query": "甲项目的 ZT-04 设备，英文名称 spring 在该版本批准的中文译名是什么？",
+      "as_of": 202406,
+      "gold_source": "甲/ZT-04/v1",
+      "gold": "张紧簧",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v1",
+              1
+            ],
+            [
+              "甲/MX-72/v1",
+              2
+            ],
+            [
+              "甲/MX-27/v1",
+              1
+            ],
+            [
+              "甲/MX-27/v1",
+              2
+            ],
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              2
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 381
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 149
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/ZT-40/v1",
+              1
+            ],
+            [
+              "甲/ZT-40/v1",
+              2
+            ],
+            [
+              "甲/ZT-04/v1",
+              1
+            ],
+            [
+              "甲/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 222
+        }
+      }
+    },
+    {
+      "query": "甲项目的 ZT-04 设备，英文名称 spring 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "甲/ZT-04/v2",
+      "gold": "预紧弹簧",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "甲/MX-72/v2",
+              1
+            ],
+            [
+              "甲/MX-72/v2",
+              2
+            ],
+            [
+              "甲/MX-27/v2",
+              1
+            ],
+            [
+              "甲/MX-27/v2",
+              2
+            ],
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              2
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 380
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 149
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "甲/ZT-40/v2",
+              1
+            ],
+            [
+              "甲/ZT-40/v2",
+              2
+            ],
+            [
+              "甲/ZT-04/v2",
+              1
+            ],
+            [
+              "甲/ZT-04/v2",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 222
+        }
+      }
+    },
+    {
+      "query": "乙项目的 ZT-04 设备，英文名称 spring 在该版本批准的中文译名是什么？",
+      "as_of": 202506,
+      "gold_source": "乙/ZT-04/v1",
+      "gold": "止动簧",
+      "arms": {
+        "whole": {
+          "evidence": [
+            [
+              "乙/MX-72/v1",
+              1
+            ],
+            [
+              "乙/MX-72/v1",
+              2
+            ],
+            [
+              "乙/MX-27/v1",
+              1
+            ],
+            [
+              "乙/MX-27/v1",
+              2
+            ],
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              2
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 379
+        },
+        "fragments": {
+          "evidence": [
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              1
+            ]
+          ],
+          "contains_evidence": false,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 149
+        },
+        "expanded": {
+          "evidence": [
+            [
+              "乙/ZT-40/v1",
+              1
+            ],
+            [
+              "乙/ZT-40/v1",
+              2
+            ],
+            [
+              "乙/ZT-04/v1",
+              1
+            ],
+            [
+              "乙/ZT-04/v1",
+              2
+            ]
+          ],
+          "contains_evidence": true,
+          "reply": "spring",
+          "exact": false,
+          "input_tokens": 221
+        }
+      }
+    }
+  ]
+}

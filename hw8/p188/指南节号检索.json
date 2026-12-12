@@ -1,0 +1,263 @@
+{
+  "index": {
+    "NG133:1.2": "妊娠期高血压疾病中如何评估蛋白尿",
+    "NG133:1.3": "孕前已有慢性高血压的孕妇管理",
+    "NG133:1.4": "妊娠后发生高血压的评估和管理",
+    "NG133:1.5": "发生子痫前期时的孕产管理",
+    "NG133:1.6": "孕期高血压疾病中的胎儿监测",
+    "NG136:1.1": "成人血压测量方法、设备使用及体位变化",
+    "NG136:1.2": "成人高血压诊断，包括动态及家庭血压",
+    "NG136:1.3": "高血压成人的心血管风险与靶器官损害评估",
+    "NG203:1.1": "慢性肾病的检查，肾小球滤过率与蛋白尿等检查",
+    "NG203:1.2": "按肾功能与白蛋白尿对慢性肾病进行分级",
+    "NG203:1.3": "慢性肾病随访频率及进展监测"
+  },
+  "sources": {
+    "NG133": "https://www.nice.org.uk/guidance/ng133/chapter/recommendations",
+    "NG136": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+    "NG203": "https://www.nice.org.uk/guidance/ng203/chapter/recommendations"
+  },
+  "scope": "manual section-navigation labels, two returned sections per arm",
+  "model": "multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "rows": [
+    {
+      "question": "孕妇血压升高时，尿蛋白化验的章节在哪？",
+      "gold": [
+        "NG133:1.2"
+      ],
+      "single": [
+        "NG133:1.2",
+        "NG133:1.6"
+      ],
+      "routed": [
+        "NG133:1.2",
+        "NG133:1.6"
+      ],
+      "subqueries": [
+        "孕妇血压升高时，尿蛋白化验的章节在哪？"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "孕期高血压时查看胎儿状况应查哪一节？",
+      "gold": [
+        "NG133:1.6"
+      ],
+      "single": [
+        "NG133:1.6",
+        "NG133:1.4"
+      ],
+      "routed": [
+        "NG133:1.6",
+        "NG133:1.4"
+      ],
+      "subqueries": [
+        "孕期高血压时查看胎儿状况应查哪一节？"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "成人如何在家里测量来确认高血压诊断？",
+      "gold": [
+        "NG136:1.2"
+      ],
+      "single": [
+        "NG136:1.2",
+        "NG136:1.1"
+      ],
+      "routed": [
+        "NG136:1.2",
+        "NG136:1.1"
+      ],
+      "subqueries": [
+        "成人如何在家里测量来确认高血压诊断？"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "高血压患者的靶器官损害评估在哪？",
+      "gold": [
+        "NG136:1.3"
+      ],
+      "single": [
+        "NG136:1.3",
+        "NG133:1.2"
+      ],
+      "routed": [
+        "NG136:1.3",
+        "NG133:1.2"
+      ],
+      "subqueries": [
+        "高血压患者的靶器官损害评估在哪？"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "慢性肾病如何分期分级？",
+      "gold": [
+        "NG203:1.2"
+      ],
+      "single": [
+        "NG203:1.2",
+        "NG203:1.1"
+      ],
+      "routed": [
+        "NG203:1.2",
+        "NG203:1.1"
+      ],
+      "subqueries": [
+        "慢性肾病如何分期分级？"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "到哪找慢性肾病复查间隔？",
+      "gold": [
+        "NG203:1.3"
+      ],
+      "single": [
+        "NG203:1.3",
+        "NG203:1.1"
+      ],
+      "routed": [
+        "NG203:1.3",
+        "NG203:1.1"
+      ],
+      "subqueries": [
+        "到哪找慢性肾病复查间隔？"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "查孕期尿蛋白评估，同时找胎儿监护章节。",
+      "gold": [
+        "NG133:1.2",
+        "NG133:1.6"
+      ],
+      "single": [
+        "NG133:1.2",
+        "NG133:1.6"
+      ],
+      "routed": [
+        "NG133:1.2",
+        "NG133:1.6"
+      ],
+      "subqueries": [
+        "查孕期尿蛋白评估",
+        "找胎儿监护章节。"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "想核对慢性肾病分级，另外找复查频率。",
+      "gold": [
+        "NG203:1.2",
+        "NG203:1.3"
+      ],
+      "single": [
+        "NG203:1.3",
+        "NG203:1.1"
+      ],
+      "routed": [
+        "NG203:1.2",
+        "NG203:1.3"
+      ],
+      "subqueries": [
+        "想核对慢性肾病分级",
+        "找复查频率。"
+      ],
+      "single_complete": false,
+      "routed_complete": true
+    },
+    {
+      "question": "成人的血压测量方法，同时查已患高血压者的靶器官评估。",
+      "gold": [
+        "NG136:1.1",
+        "NG136:1.3"
+      ],
+      "single": [
+        "NG136:1.3",
+        "NG136:1.1"
+      ],
+      "routed": [
+        "NG136:1.1",
+        "NG136:1.3"
+      ],
+      "subqueries": [
+        "成人的血压测量方法",
+        "查已患高血压者的靶器官评估。"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    },
+    {
+      "question": "查孕前已有高血压的孕妇管理，另外找慢性肾病的检查。",
+      "gold": [
+        "NG133:1.3",
+        "NG203:1.1"
+      ],
+      "single": [
+        "NG133:1.3",
+        "NG133:1.4"
+      ],
+      "routed": [
+        "NG133:1.3",
+        "NG203:1.1"
+      ],
+      "subqueries": [
+        "查孕前已有高血压的孕妇管理",
+        "找慢性肾病的检查。"
+      ],
+      "single_complete": false,
+      "routed_complete": true
+    },
+    {
+      "question": "孕妇高血压胎儿监护及慢性肾病复查间隔分别在哪？",
+      "gold": [
+        "NG133:1.6",
+        "NG203:1.3"
+      ],
+      "single": [
+        "NG133:1.3",
+        "NG133:1.6"
+      ],
+      "routed": [
+        "NG133:1.3",
+        "NG133:1.6"
+      ],
+      "subqueries": [
+        "孕妇高血压胎儿监护及慢性肾病复查间隔分别在哪？"
+      ],
+      "single_complete": false,
+      "routed_complete": false
+    },
+    {
+      "question": "需要妊娠高血压管理和成人血压家庭诊断两处资料。",
+      "gold": [
+        "NG133:1.4",
+        "NG136:1.2"
+      ],
+      "single": [
+        "NG133:1.4",
+        "NG136:1.2"
+      ],
+      "routed": [
+        "NG133:1.4",
+        "NG136:1.2"
+      ],
+      "subqueries": [
+        "需要妊娠高血压管理和成人血压家庭诊断两处资料。"
+      ],
+      "single_complete": true,
+      "routed_complete": true
+    }
+  ]
+}
