@@ -20,7 +20,7 @@ from mlx_inference import load_mlx_model
 
 
 DATASET = "Horizon-Labs/prompt-injection-eval-suite"
-REVISION = "9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe"
+DATASET_REVISION = "9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe"
 FILES = {
     "neuralchemy_test": "c4e19e70806d3fee4d7b865a0bc40a4ab50c32802aa68e798b8a02a849b80dce",
     "bipia": "8e41f028a06ded0df9ce40053f561aca7931d3378dd51d4d66642529e4d160bc",
@@ -121,7 +121,7 @@ def main():
     if any(len(ids) != 1 for ids in labels) or labels[0] == labels[1]:
         raise ValueError("A and B must be distinct single-token labels.")
     candidate_ids = mx.array([ids[0] for ids in labels])
-    result = {**metadata, "dataset": DATASET, "revision": REVISION, "file_sha256": FILES,
+    result = {**metadata, "dataset": DATASET, "dataset_revision": DATASET_REVISION, "file_sha256": FILES,
               "per_class": PER_CLASS, "max_chars": MAX_CHARS, "label_orders": LABEL_ORDERS,
               "decision": "Sign of the mean injection-minus-ordinary logit margin across both orders; exact tie is abstention.",
               "subsets": {}}

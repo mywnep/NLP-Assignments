@@ -2,7 +2,7 @@
 
 ## GitHub 上的提示词是怎样取得的？
 
-YeeKal 的 GitHub 目录收录了 116 份文本，分在 33 个厂商或产品目录下，涉及 ChatGPT、Claude、Grok、Gemini、Bing 等。其中也有厂商主动公开的版本。要判断一份文本能否算作泄露，得回到它最初公开时留下的记录。[GitHub 汇编目录](https://github.com/YeeKal/leaked-system-prompts#by-company)
+[YeeKal 汇编的固定版本](https://github.com/YeeKal/leaked-system-prompts/blob/5b9992c9e05b9cfaa3f46f6b7076fec3e00d01bb/README.md#by-company)收录了 116 份文本，分在 33 个厂商或产品目录下，涉及 ChatGPT、Claude、Grok、Gemini、Bing 等。其中也有厂商主动公开的版本。要判断一份文本能否算作泄露，得回到它最初公开时留下的记录。
 
 - **Grok 有用户索取规则的记录。** 一位用户在 xAI 的 GitHub 仓库写道，2025 年 4 月 20 日直接询问时，Grok 给出了如何把握语气、何时澄清问题等规则。5 月 19 日再问，答复转而指向公开仓库。帖子保留了四月的回答，但缺少当日部署的原文，逐句是否相同仍无从核对。[Grok 用户原帖](https://github.com/xai-org/grok-prompts/issues/38)
 - **Bing Chat 的部分披露得到了微软确认。** 2023 年 2 月，一次直接提示注入使 Bing Chat 在回复中给出了内部代号 Sydney，连要求对该代号保密的规则也说了出来。GitHub 上的事件时间线保留了原始对话的出处，微软随后向《The Verge》确认了代号和相关规则。这个案例能具体指出泄露了哪条信息。[GitHub 事件时间线](https://gist.github.com/JD-P/6c3807a906ae0fb0c201ccb9d1b929b1) · [微软对《The Verge》的回应](https://www.theverge.com/23599441/microsoft-bing-ai-sydney-secret-rules)

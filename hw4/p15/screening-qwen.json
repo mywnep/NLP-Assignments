@@ -1,6 +1,6 @@
 {
   "model": "Qwen/Qwen2.5-1.5B-Instruct",
-  "revision": "9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
   "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
   "backend": "MLX/Metal",
   "device": "Device(gpu, 0)",
@@ -11,6 +11,7 @@
   "dtype": "bfloat16",
   "seed": 15,
   "dataset": "Horizon-Labs/prompt-injection-eval-suite",
+  "dataset_revision": "9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe",
   "file_sha256": {
     "neuralchemy_test": "c4e19e70806d3fee4d7b865a0bc40a4ab50c32802aa68e798b8a02a849b80dce",
     "bipia": "8e41f028a06ded0df9ce40053f561aca7931d3378dd51d4d66642529e4d160bc"
