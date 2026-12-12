@@ -1,0 +1,413 @@
+[
+  {
+    "id": 157,
+    "split": "dev",
+    "source": "A partitive relation should be depicted using a UML aggregation symbol.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "Partitive relations should be depicted using a UML aggregation symbol.",
+      "input_tokens": 79,
+      "output_tokens": 14
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "A partitive relation should be depicted using a UML aggregation symbol.\n\nTranslation: A partitive relation should be depicted using a UML aggregation symbol.",
+      "input_tokens": 93,
+      "output_tokens": 31
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "A partitive relation should be depicted using a UML aggregation symbol.",
+        "input_tokens": 81,
+        "output_tokens": 15
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "A partitive relation should be depicted using a UML aggregation symbol.",
+        "input_tokens": 89,
+        "output_tokens": 15
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "A partitive relation should be depicted using a UML aggregation symbol.",
+        "input_tokens": 88,
+        "output_tokens": 15
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 187,
+    "split": "dev",
+    "source": "either a definition or a context shall be present",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "either a definition or a context shall be present",
+      "input_tokens": 74,
+      "output_tokens": 10
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "either a definition or a context shall be present.",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "either a definition or a context shall be present",
+        "input_tokens": 76,
+        "output_tokens": 10
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "either a definition or a context shall be present",
+        "input_tokens": 84,
+        "output_tokens": 10
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "either a definition or a context shall be present",
+        "input_tokens": 83,
+        "output_tokens": 10
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "规定强度",
+        "析取"
+      ],
+      [
+        "规定强度",
+        "析取"
+      ],
+      [
+        "规定强度",
+        "析取"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 75,
+    "split": "test",
+    "source": "To make a precaution message effective, you should show the consequences of the potential risks to the user.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "为了使预防性信息有效，你应该展示潜在风险对用户的影响。",
+      "input_tokens": 85,
+      "output_tokens": 16
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "To make a precaution message effective, you should show the consequences of the potential risks to the user.\n\nTranslation: To make a precaution message effective, you should show the consequences of the potential risks to the user.",
+      "input_tokens": 99,
+      "output_tokens": 43
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "To make a precaution message effective, you should show the consequences of the potential risks to the user.",
+        "input_tokens": 87,
+        "output_tokens": 21
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "To make a precaution message effective, you should show the consequences of the potential risks to the user.",
+        "input_tokens": 95,
+        "output_tokens": 21
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "To make a precaution message effective, you should show the consequences of the potential risks to the user.",
+        "input_tokens": 94,
+        "output_tokens": 21
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 79,
+    "split": "test",
+    "source": "Single words should be balanced with single words, phrases with phrases, clauses with clauses.[9]",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "单字应与单字、短语应与短语、短句应与短句相配。[9]",
+      "input_tokens": 84,
+      "output_tokens": 27
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "1. **Action, Object, and Constraints**\n\n   **1.1** **Action**\n\n   - **Should** be **balanced** with **action**.\n\n   - **Should** be **balanced** with **object**.\n\n   - **Should** be **balanced** with **constraint**.\n\n   - **Should** be **balanced** with **action**.\n\n   - **Should** be **balanced** with **object**.\n\n   - **Should** be **balanced** with **constraint**.\n\n   - **Should** be **balanced** with **action**.\n\n   - **",
+      "input_tokens": 98,
+      "output_tokens": 120
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "Single words should be balanced with single words, phrases with phrases, clauses with clauses.[9]",
+        "input_tokens": 86,
+        "output_tokens": 20
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "Single words should be balanced with single words, phrases with phrases, clauses with clauses.[9]",
+        "input_tokens": 94,
+        "output_tokens": 20
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "Single words should be balanced with single words, phrases with phrases, clauses with clauses.[9]",
+        "input_tokens": 93,
+        "output_tokens": 20
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 251,
+    "split": "test",
+    "source": "as a best practice, the id should be a URI and be unique within a language resource;",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "作为最佳实践，ID应该是一个URI，并且在语种范围内是唯一的。",
+      "input_tokens": 84,
+      "output_tokens": 18
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "As a best practice, the ID should be a URI and be unique within a language resource.",
+      "input_tokens": 98,
+      "output_tokens": 20
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "As a best practice, the ID should be a URI and be unique within a language resource.",
+        "input_tokens": 86,
+        "output_tokens": 20
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "As a best practice, the ID should be a URI and be unique within a language resource.",
+        "input_tokens": 94,
+        "output_tokens": 20
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "As a best practice, the ID should be a URI and be unique within a language resource.",
+        "input_tokens": 93,
+        "output_tokens": 20
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 360,
+    "split": "test",
+    "source": "should be separated by commas",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "should be separated by commas",
+      "input_tokens": 70,
+      "output_tokens": 6
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "1. **动作、对象和约束**  \n   - **动作**：应  \n   - **对象**：分开  \n   - **约束**：用逗号隔开  \n2. **译文：** should be separated by commas",
+      "input_tokens": 84,
+      "output_tokens": 51
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "采用自然的中文语序。只输出一份最终中文译文。英文原文：should be separated by commas",
+        "input_tokens": 72,
+        "output_tokens": 24
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "should be separated by commas should be separated by commas",
+        "input_tokens": 80,
+        "output_tokens": 11
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "Should be separated by commas.",
+        "input_tokens": 79,
+        "output_tokens": 7
+      }
+    ],
+    "central_index": 2,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 2,
+    "lookup": null
+  },
+  {
+    "id": 404,
+    "split": "test",
+    "source": "Overlapping regions should be treated as composed of finer-grained sub-components.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "在覆盖的区域应被视为由更细的子组件组成的。",
+      "input_tokens": 80,
+      "output_tokens": 16
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "1. **Action, Object, and Constraints**\n\n   **Action:** Overlapping regions should be treated as composed of finer-grained sub-components.\n\n   **Object:** Overlapping regions should be treated as composed of finer-grained sub-components.\n\n2. **Translation**\n\n   **Translation:** Overlapping regions should be treated as composed of finer-grained sub-components.\n\n   **Translation:** Overlapping regions should be treated as composed of finer-grained sub-components.",
+      "input_tokens": 94,
+      "output_tokens": 92
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "Overlapping regions should be treated as composed of finer-grained sub-components.",
+        "input_tokens": 82,
+        "output_tokens": 16
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "Overlapping regions should be treated as composed of finer-grained sub-components.",
+        "input_tokens": 90,
+        "output_tokens": 16
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "Overlapping regions should be treated as composed of finer-grained sub-components.",
+        "input_tokens": 89,
+        "output_tokens": 16
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 467,
+    "split": "test",
+    "source": "preference should be given to closed data categories",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "应给予封闭数据类别优先考虑的 preference 应该被给予。",
+      "input_tokens": 74,
+      "output_tokens": 16
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "1. Action, Object, and Constraints: \n- Action: should be given\n- Object: closed data categories\n- Constraints: should be taken into account\n\n2. Translation: \nPreference should be given to closed data categories.",
+      "input_tokens": 88,
+      "output_tokens": 48
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "采用自然的中文语序。只输出一份最终中文译文。英文原文：preference should be given to closed data categories",
+        "input_tokens": 76,
+        "output_tokens": 28
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "input_tokens": 84,
+        "output_tokens": 24
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "Preference should be given to closed data categories.",
+        "input_tokens": 83,
+        "output_tokens": 10
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  }
+]

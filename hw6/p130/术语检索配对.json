@@ -1,0 +1,367 @@
+{
+  "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit@a5339a4",
+  "seed": 7,
+  "max_new_tokens": 84,
+  "decoding": "greedy",
+  "system": "你是技术标准的英中译者。技术标准用语：shall 为“应”，should 为“宜”。保留条件、作用对象、数量及单位。",
+  "bank": [
+    [
+      "terms",
+      "术语",
+      1221
+    ],
+    [
+      "subject field",
+      "主题领域",
+      1233
+    ],
+    [
+      "data categories",
+      "数据类别",
+      1226
+    ],
+    [
+      "classes",
+      "类",
+      764
+    ],
+    [
+      "notes",
+      "注释",
+      1373
+    ],
+    [
+      "fields",
+      "字段",
+      1105
+    ],
+    [
+      "lines",
+      "线",
+      1575
+    ],
+    [
+      "purpose",
+      "目的",
+      1121
+    ],
+    [
+      "dictionary",
+      "词典",
+      1629
+    ],
+    [
+      "language",
+      "语言",
+      1239
+    ],
+    [
+      "annex",
+      "附录",
+      910
+    ],
+    [
+      "definition",
+      "定义",
+      317
+    ],
+    [
+      "lemma",
+      "词目",
+      1629
+    ],
+    [
+      "context",
+      "语境",
+      1236
+    ],
+    [
+      "fault",
+      "故障",
+      null
+    ],
+    [
+      "effective date",
+      "生效日期",
+      null
+    ]
+  ],
+  "records": [
+    {
+      "id": 98,
+      "query": "terms that are not specific to that subject field should not be taken into consideration",
+      "hits": [
+        {
+          "term": "terms",
+          "zh": "术语",
+          "bank_row": 1221,
+          "start": 0
+        },
+        {
+          "term": "subject field",
+          "zh": "主题领域",
+          "bank_row": 1233,
+          "start": 36
+        }
+      ],
+      "retrieved": {
+        "terms": [
+          [
+            "terms",
+            "术语"
+          ],
+          [
+            "subject field",
+            "主题领域"
+          ]
+        ],
+        "user": "本条术语表：terms＝术语；subject field＝主题领域。只写最终译文。\n英文原文：terms that are not specific to that subject field should not be taken into consideration",
+        "reply": "terms that are not specific to that subject field should not be taken into consideration",
+        "input_tokens": 88,
+        "output_tokens": 16
+      },
+      "given": {
+        "terms": [
+          [
+            "terms",
+            "术语"
+          ],
+          [
+            "subject field",
+            "主题领域"
+          ]
+        ],
+        "user": "本条术语表：terms＝术语；subject field＝主题领域。只写最终译文。\n英文原文：terms that are not specific to that subject field should not be taken into consideration",
+        "reply": "terms that are not specific to that subject field should not be taken into consideration",
+        "input_tokens": 88,
+        "output_tokens": 16
+      }
+    },
+    {
+      "id": 267,
+      "query": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+      "hits": [
+        {
+          "term": "data categories",
+          "zh": "数据类别",
+          "bank_row": 1226,
+          "start": 12
+        },
+        {
+          "term": "classes",
+          "zh": "类",
+          "bank_row": 764,
+          "start": 95
+        }
+      ],
+      "retrieved": {
+        "terms": [
+          [
+            "data categories",
+            "数据类别"
+          ],
+          [
+            "classes",
+            "类"
+          ]
+        ],
+        "user": "本条术语表：data categories＝数据类别；classes＝类。只写最终译文。\n英文原文：The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "input_tokens": 92,
+        "output_tokens": 20
+      },
+      "given": {
+        "terms": [
+          [
+            "data categories",
+            "数据类别"
+          ],
+          [
+            "classes",
+            "类"
+          ]
+        ],
+        "user": "本条术语表：data categories＝数据类别；classes＝类。只写最终译文。\n英文原文：The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "input_tokens": 92,
+        "output_tokens": 20
+      }
+    },
+    {
+      "id": 341,
+      "query": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+      "hits": [
+        {
+          "term": "notes",
+          "zh": "注释",
+          "bank_row": 1373,
+          "start": 0
+        },
+        {
+          "term": "fields",
+          "zh": "字段",
+          "bank_row": 1105,
+          "start": 99
+        }
+      ],
+      "retrieved": {
+        "terms": [
+          [
+            "notes",
+            "注释"
+          ],
+          [
+            "fields",
+            "字段"
+          ]
+        ],
+        "user": "本条术语表：notes＝注释；fields＝字段。只写最终译文。\n英文原文：Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "reply": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "input_tokens": 93,
+        "output_tokens": 22
+      },
+      "given": {
+        "terms": [
+          [
+            "notes",
+            "注释"
+          ],
+          [
+            "fields",
+            "字段"
+          ]
+        ],
+        "user": "本条术语表：notes＝注释；fields＝字段。只写最终译文。\n英文原文：Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "reply": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "input_tokens": 93,
+        "output_tokens": 22
+      }
+    },
+    {
+      "id": 359,
+      "query": "Two different association lines should be drawn",
+      "hits": [
+        {
+          "term": "lines",
+          "zh": "线",
+          "bank_row": 1575,
+          "start": 26
+        }
+      ],
+      "retrieved": {
+        "terms": [
+          [
+            "lines",
+            "线"
+          ]
+        ],
+        "user": "本条术语表：lines＝线。只写最终译文。\n英文原文：Two different association lines should be drawn",
+        "reply": "Two different association lines should be drawn.",
+        "input_tokens": 74,
+        "output_tokens": 9
+      },
+      "given": {
+        "terms": [
+          [
+            "association lines",
+            "关联线"
+          ]
+        ],
+        "user": "本条术语表：association lines＝关联线。只写最终译文。\n英文原文：Two different association lines should be drawn",
+        "reply": "Two different association lines should be drawn.",
+        "input_tokens": 76,
+        "output_tokens": 9
+      }
+    },
+    {
+      "id": 392,
+      "query": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+      "hits": [
+        {
+          "term": "purpose",
+          "zh": "目的",
+          "bank_row": 1121,
+          "start": 4
+        }
+      ],
+      "retrieved": {
+        "terms": [
+          [
+            "purpose",
+            "目的"
+          ]
+        ],
+        "user": "本条术语表：purpose＝目的。只写最终译文。\n英文原文：The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "reply": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "input_tokens": 83,
+        "output_tokens": 17
+      },
+      "given": {
+        "terms": [
+          [
+            "purpose",
+            "目的"
+          ],
+          [
+            "data requirements",
+            "数据要求"
+          ]
+        ],
+        "user": "本条术语表：purpose＝目的；data requirements＝数据要求。只写最终译文。\n英文原文：The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "reply": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "input_tokens": 89,
+        "output_tokens": 17
+      }
+    },
+    {
+      "id": 424,
+      "query": "The dictionary should be created for each language to make effective use of this rule set.",
+      "hits": [
+        {
+          "term": "dictionary",
+          "zh": "词典",
+          "bank_row": 1629,
+          "start": 4
+        },
+        {
+          "term": "language",
+          "zh": "语言",
+          "bank_row": 1239,
+          "start": 42
+        }
+      ],
+      "retrieved": {
+        "terms": [
+          [
+            "dictionary",
+            "词典"
+          ],
+          [
+            "language",
+            "语言"
+          ]
+        ],
+        "user": "本条术语表：dictionary＝词典；language＝语言。只写最终译文。\n英文原文：The dictionary should be created for each language to make effective use of this rule set.",
+        "reply": "The dictionary should be created for each language to make effective use of this rule set.",
+        "input_tokens": 89,
+        "output_tokens": 18
+      },
+      "given": {
+        "terms": [
+          [
+            "dictionary",
+            "词典"
+          ],
+          [
+            "rule set",
+            "规则集"
+          ]
+        ],
+        "user": "本条术语表：dictionary＝词典；rule set＝规则集。只写最终译文。\n英文原文：The dictionary should be created for each language to make effective use of this rule set.",
+        "reply": "The dictionary should be created for each language to make effective use of this rule set.",
+        "input_tokens": 91,
+        "output_tokens": 18
+      }
+    }
+  ]
+}

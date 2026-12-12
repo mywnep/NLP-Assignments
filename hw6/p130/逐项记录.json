@@ -1,0 +1,427 @@
+[
+  {
+    "id": 157,
+    "split": "dev",
+    "source": "A partitive relation should be depicted using a UML aggregation symbol.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "Partitive relations should be depicted using a UML aggregation symbol.",
+      "input_tokens": 79,
+      "output_tokens": 14
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "A partitive relation should be depicted using a UML aggregation symbol.\n\nTranslation: A partitive relation should be depicted using a UML aggregation symbol.",
+      "input_tokens": 93,
+      "output_tokens": 31
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "A partitive relation should be depicted using a UML aggregation symbol.",
+        "input_tokens": 81,
+        "output_tokens": 15
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "A partitive relation should be depicted using a UML aggregation symbol.",
+        "input_tokens": 89,
+        "output_tokens": 15
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "A partitive relation should be depicted using a UML aggregation symbol.",
+        "input_tokens": 88,
+        "output_tokens": 15
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 187,
+    "split": "dev",
+    "source": "either a definition or a context shall be present",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "either a definition or a context shall be present",
+      "input_tokens": 74,
+      "output_tokens": 10
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "either a definition or a context shall be present.",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "either a definition or a context shall be present",
+        "input_tokens": 76,
+        "output_tokens": 10
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "either a definition or a context shall be present",
+        "input_tokens": 84,
+        "output_tokens": 10
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "either a definition or a context shall be present",
+        "input_tokens": 83,
+        "output_tokens": 10
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "规定强度",
+        "析取"
+      ],
+      [
+        "规定强度",
+        "析取"
+      ],
+      [
+        "规定强度",
+        "析取"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 98,
+    "split": "test",
+    "source": "terms that are not specific to that subject field should not be taken into consideration",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "shall not be taken into consideration",
+      "input_tokens": 80,
+      "output_tokens": 7
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "1. Actions, objects, and constraints should be specified for actions, objects, and constraints that are not specific to that subject field.\n\n2. The following terms should not be taken into consideration: actions, objects, and constraints that are not specific to that subject field.",
+      "input_tokens": 94,
+      "output_tokens": 55
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "terms that are not specific to that subject field should not be taken into consideration",
+        "input_tokens": 82,
+        "output_tokens": 16
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "terms that are not specific to that subject field should not be taken into consideration",
+        "input_tokens": 90,
+        "output_tokens": 16
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "terms that are not specific to that subject field should not be taken into consideration",
+        "input_tokens": 89,
+        "output_tokens": 16
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议性否定"
+      ],
+      [
+        "建议性否定"
+      ],
+      [
+        "建议性否定"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 267,
+    "split": "test",
+    "source": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "本附录中的数据类别清单将作为补充，以适配相应的类别。",
+      "input_tokens": 84,
+      "output_tokens": 18
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+      "input_tokens": 98,
+      "output_tokens": 20
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "input_tokens": 86,
+        "output_tokens": 20
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "input_tokens": 94,
+        "output_tokens": 20
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+        "input_tokens": 93,
+        "output_tokens": 20
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "规定强度",
+        "附录编号"
+      ],
+      [
+        "规定强度",
+        "附录编号"
+      ],
+      [
+        "规定强度",
+        "附录编号"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": {
+      "instruction": "本条术语表：data categories＝数据类别；classes＝类。只写最终译文。",
+      "reply": "The list of data categories provided in Annex B shall be used in complement to the appropriate classes.",
+      "input_tokens": 92,
+      "output_tokens": 20
+    }
+  },
+  {
+    "id": 341,
+    "split": "test",
+    "source": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "请尽量减少通知，只在必要时使用。",
+      "input_tokens": 86,
+      "output_tokens": 12
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+      "input_tokens": 100,
+      "output_tokens": 22
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "input_tokens": 88,
+        "output_tokens": 22
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "input_tokens": 96,
+        "output_tokens": 22
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "Notes shall be kept to a minimum and only be used if the information cannot be documented in other fields.",
+        "input_tokens": 95,
+        "output_tokens": 22
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "规定强度",
+        "必要条件"
+      ],
+      [
+        "规定强度",
+        "必要条件"
+      ],
+      [
+        "规定强度",
+        "必要条件"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 359,
+    "split": "test",
+    "source": "Two different association lines should be drawn",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "Two different association lines should be drawn.",
+      "input_tokens": 72,
+      "output_tokens": 9
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "Two different association lines should be drawn.\n\nTranslation: \nTwo different association lines should be drawn.",
+      "input_tokens": 86,
+      "output_tokens": 20
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "Two different association lines should be drawn.",
+        "input_tokens": 74,
+        "output_tokens": 9
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "Two different association lines should be drawn.",
+        "input_tokens": 82,
+        "output_tokens": 9
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "Two different association lines should be drawn",
+        "input_tokens": 81,
+        "output_tokens": 8
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "建议强度",
+        "数量"
+      ],
+      [
+        "建议强度",
+        "数量"
+      ],
+      [
+        "建议强度",
+        "数量"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 392,
+    "split": "test",
+    "source": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "目的应当明确并应包含数据要求的基准。",
+      "input_tokens": 81,
+      "output_tokens": 12
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+      "input_tokens": 95,
+      "output_tokens": 17
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "input_tokens": 83,
+        "output_tokens": 17
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "input_tokens": 91,
+        "output_tokens": 17
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "The purpose shall be clearly articulated and shall comprise the basis for specifying data requirements.",
+        "input_tokens": 90,
+        "output_tokens": 17
+      }
+    ],
+    "central_index": 0,
+    "checks": [
+      [
+        "规定强度"
+      ],
+      [
+        "规定强度"
+      ],
+      [
+        "规定强度"
+      ]
+    ],
+    "selected_index": 0,
+    "lookup": null
+  },
+  {
+    "id": 424,
+    "split": "test",
+    "source": "The dictionary should be created for each language to make effective use of this rule set.",
+    "direct": {
+      "instruction": "将原句译成中文，只写最终译文。",
+      "reply": "字典应根据语言创建，以有效利用此规则集。",
+      "input_tokens": 82,
+      "output_tokens": 15
+    },
+    "decomposition": {
+      "instruction": "写两行。第一行列出动作、对象和约束。第二行以“译文：”开头给出完整译文。",
+      "reply": "1. The dictionary should be created for each language to ensure effective use of this rule set.\n\n2. The dictionary should be created for each language to ensure effective use of this rule set.",
+      "input_tokens": 96,
+      "output_tokens": 39
+    },
+    "pool": [
+      {
+        "instruction": "采用自然的中文语序。只输出一份最终中文译文。",
+        "reply": "The dictionary should be created for each language to ensure effective use of this rule set.",
+        "input_tokens": 84,
+        "output_tokens": 18
+      },
+      {
+        "instruction": "先处理句中的条件，再安排主句，保持原义。只输出一份最终中文译文。",
+        "reply": "The dictionary should be created for each language to make effective use of this rule set.",
+        "input_tokens": 92,
+        "output_tokens": 18
+      },
+      {
+        "instruction": "从动作及其作用对象入手组织译句，保持原义。只输出一份最终中文译文。",
+        "reply": "The dictionary should be created for each language to make effective use of this rule set.",
+        "input_tokens": 91,
+        "output_tokens": 18
+      }
+    ],
+    "central_index": 1,
+    "checks": [
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ],
+      [
+        "建议强度"
+      ]
+    ],
+    "selected_index": 1,
+    "lookup": null
+  }
+]
